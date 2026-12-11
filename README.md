@@ -1,6 +1,6 @@
 # Complicated Things Explained Simple
 
-In diesem Repository liegt der Claude-Code-Skill `complicated-explainer-video`. Er ist für den Kanal „Complicated Things Explained Simple“ gedacht und beschreibt, wie Claude ein vertikales Erklärvideo von 60 bis 90 Sekunden produziert: Recherche, Skript, Sprachaufnahme mit einer lokalen TTS-Engine, Bilder komplett aus Code (Remotion, React, Three.js), Untertitel, Ton, Rendern als MP4 und eine Qualitätsprüfung am Ende.
+In diesem Repository liegt der Claude-Code-Skill `complicated-explainer-video`. Er ist für den Kanal „Complicated Things Explained Simple“ gedacht und beschreibt, wie Claude ein vertikales Erklärvideo von 45 bis 90 Sekunden produziert: Recherche, Skript, Sprachaufnahme mit einer lokalen TTS-Engine, Bilder komplett aus Code (Remotion, React, Three.js), Untertitel, Ton, Rendern als MP4 und eine Qualitätsprüfung am Ende.
 
 Stock-Footage, KI-generierte Bilder und ElevenLabs verwendet der Skill nicht.
 

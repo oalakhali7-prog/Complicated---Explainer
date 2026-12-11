@@ -1,5 +1,5 @@
 ---
-description: Create complete 60--90 second vertical videos for the
+description: Create complete 45--90 second vertical videos for the
   Complicated Things Explained Simple channel. Research and simplify a
   complex topic, write an engaging accurate script, generate narration
   with a local TTS engine, program every visual from code using
@@ -12,14 +12,14 @@ name: complicated-explainer-video
 # Complicated Things Explained Simple --- Video Production Skill
 
 A complete production workflow for short, cinematic explainers. The goal
-is to make a genuinely complicated idea understandable in 60--90 seconds
+is to make a genuinely complicated idea understandable in 45--90 seconds
 without making it inaccurate, childish, or visually generic.
 
 **Core promise:** one difficult idea, explained clearly, with a strong
 visual model that makes the viewer understand something they could not
 picture before.
 
-**Output:** vertical 9:16 MP4, 1080×1920, 30 fps, normally 60--90
+**Output:** vertical 9:16 MP4, 1080×1920, 30 fps, normally 45--90
 seconds, with narration, designed captions, original code-generated
 visuals, a restrained sound bed, and a QA contact sheet.
 
@@ -114,7 +114,7 @@ audio file exists.
   Video format         Vertical 9:16
   Resolution           1080 × 1920
   Frame rate           30 fps
-  Duration             60--90 seconds
+  Duration             45--90 seconds
   Visual style         Cinematic documentary + cinematic 3D
   Visual source        100% code-generated
   Narrator             Clear, natural, confident, documentary-style
@@ -196,7 +196,7 @@ If the user provides a topic, question, script, or detailed brief, start
 from that material and skip idea generation as appropriate.
 
 If the user starts the skill without a topic: 1. Generate exactly 10
-original video ideas. 2. Each idea must fit a 60--90 second explainer.
+original video ideas. 2. Each idea must fit a 45--90 second explainer.
 3. Prefer topics with a clear question, surprising mechanism,
 counterintuitive result, or everyday consequence. 4. Avoid topics that
 require a long historical preamble or extensive specialist knowledge. 5.
@@ -293,10 +293,13 @@ This is a flexible structure, not a rigid formula. Some topics need a
 chronological explanation; others need a comparison, a cause-and-effect
 chain, or a misconception-first structure.
 
-**Length and pace** - Target 60--90 seconds of finished narration. -
-Start around 135--160 spoken words per minute. For a 60-second video,
-this is roughly 135--160 words; for 90 seconds, roughly 200--240
-words. - These are planning estimates, not hard quotas. Equations,
+**Length and pace** - Target 45--90 seconds of finished narration. -
+Choose the length that fits the topic: a simple idea with one clear
+reveal can work at 45 seconds, while a mechanism with several steps may
+need up to 90 seconds. -
+Start around 135--160 spoken words per minute. For a 45-second video,
+this is roughly 100--120 words; for 60 seconds, roughly 135--160
+words; for 90 seconds, roughly 200--240 words. - These are planning estimates, not hard quotas. Equations,
 technical terms, pauses, and dramatic reveals affect duration. - Never
 pad a script to hit a word count. Never cram in extra facts to fill
 time. - Do not automatically speed the voice up by 1.3×. Natural
@@ -732,7 +735,7 @@ or unexpected audio gap exists.
 Use `ffprobe` or an equivalent validator to verify: - File exists and is
 non-empty. - Video codec is broadly compatible (normally H.264). -
 Resolution is 1080×1920. - Frame rate is 30 fps. - Audio stream exists
-and is AAC or another requested compatible format. - Duration is 60--90
+and is AAC or another requested compatible format. - Duration is 45--90
 seconds unless the user explicitly requested another duration. -
 Audio/video durations are aligned. - The file can be decoded from
 beginning to end.
@@ -844,7 +847,7 @@ Before delivery, all applicable items must be checked:
 
 -   [ ] Topic is focused on one central question.
 -   [ ] Important claims are recorded and supported in `research.md`.
--   [ ] Script is understandable, accurate, and 60--90 seconds at a
+-   [ ] Script is understandable, accurate, and 45--90 seconds at a
     natural pace.
 -   [ ] Hook starts immediately and the ending answers the opening
     question.
