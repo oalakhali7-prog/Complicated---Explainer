@@ -531,10 +531,12 @@ another voice silently.
 chat. In cloud sessions the network proxy adds the key for
 `api.elevenlabs.io` (send any placeholder such as `sk_proxy` in the
 `xi-api-key` header); locally use `ELEVENLABS_API_KEY`. The key is
-stored in the user's cloud environment "minecraft-shorts". If the
+stored as a network secret (host `api.elevenlabs.io`, header
+`xi-api-key`) in the user's cloud environment "complicated-explainer",
+which is made for this repository; "minecraft-shorts" has it too. If the
 current session's environment refuses `api.elevenlabs.io`, move the
-session to that environment (the user approves the switch) instead of
-asking for the key in chat.
+session to one of those environments (the user approves the switch)
+instead of asking for the key in chat.
 
 **Credits:** before generating, check the remaining characters with
 `GET https://api.elevenlabs.io/v1/user/subscription`

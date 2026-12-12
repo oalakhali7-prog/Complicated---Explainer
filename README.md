@@ -52,4 +52,4 @@ Der Skill installiert seine Werkzeuge erst während der Arbeit und fragt nach, b
 - Node.js für Remotion, React und Three.js
 - FFmpeg und ffprobe
 - Python für Hilfsskripte
-- Zugang zu ElevenLabs: In Cloud-Sitzungen fügt der Netzwerk-Proxy der Umgebung „minecraft-shorts“ den Schlüssel ein, lokal die Umgebungsvariable `ELEVENLABS_API_KEY`
+- Zugang zu ElevenLabs: In Cloud-Sitzungen wählst du die Umgebung „complicated-explainer“; ihr Netzwerk-Proxy fügt den Schlüssel ein (Netzwerk-Secret für `api.elevenlabs.io`, Header `xi-api-key`), lokal die Umgebungsvariable `ELEVENLABS_API_KEY`
