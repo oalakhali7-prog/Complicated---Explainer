@@ -1,11 +1,12 @@
 ---
 description: Create complete 45--90 second vertical videos for the
   Complicated Things Explained Simple channel. Research and simplify a
-  complex topic, write an engaging accurate script, generate narration
-  with a local TTS engine, program every visual from code using
+  complex topic, write an engaging accurate script, generate the
+  narration in ElevenLabs with the user's fixed voice (Adam - Radio
+  Announcer, unprocessed), program every visual from code using
   Remotion, React and Three.js, add captions and sound, render an MP4,
-  and run visual/audio quality checks. No stock footage, AI-generated
-  images, or ElevenLabs.
+  and run visual/audio quality checks. No stock footage or
+  AI-generated images.
 name: complicated-explainer-video
 ---
 
@@ -33,11 +34,11 @@ textures, lighting, particles, and camera motion in code. Do not use
 stock footage, downloaded photos, AI-generated images, or pre-made video
 clips.
 
-**Voice rule:** do not use ElevenLabs. Claude Code is not itself a
-speech-synthesis engine; it must call a real TTS engine. Use the local
-TTS adapter described below, with Kokoro as the preferred local provider
-when available. Never pretend that narration has been generated if no
-audio file exists.
+**Voice rule:** the narration is always made in ElevenLabs with the
+user's fixed voice **Adam - Radio Announcer** and fixed settings (Stage
+5), and it is used exactly as ElevenLabs returns it: no speed-up, no
+pitch shift, no pause cutting. Never pretend that narration has been
+generated if no audio file exists.
 
 ------------------------------------------------------------------------
 
@@ -507,59 +508,66 @@ the output frames are non-black, stable, and deterministic. 5. Confirm
 the final renderer can access the required fonts and assets. 6. Only
 then build the full scene system.
 
-### Stage 5 --- Narration and TTS
+### Stage 5 --- Narration (ElevenLabs)
 
-**ElevenLabs is not used.** Do not call ElevenLabs APIs, look for an
-ElevenLabs key, or install an ElevenLabs client.
+**Always make the narration yourself in ElevenLabs** with the user's
+fixed voice and settings, the same as in the user's other video skill.
+Never change the voice, model or settings unless the user asks. Do not
+use Kokoro, Piper, `say` or any other voice instead. If ElevenLabs
+cannot be reached, stop and say why in one line; do not fall back to
+another voice silently.
 
-Claude Code does not natively turn text into a voice recording. It must
-invoke a TTS engine. The default approach is a local TTS adapter so the
-workflow does not depend on a paid voice API.
+| Setting | Value |
+|---|---|
+| Voice | **Adam - Radio Announcer**, voice_id `wBXNqKUATyqu0RtYt25i` |
+| Model | `eleven_v4` |
+| stability | 0.85 |
+| similarity_boost | 0.5 |
+| style | 0.0 |
+| use_speaker_boost | true |
+| Output | `mp3_44100_128` |
 
-**Provider selection** 1. Inspect whether a local TTS provider is
-already installed and usable. 2. Prefer **Kokoro** as the default local
-provider when it can run in the current environment and its model/voice
-files are available. 3. If Kokoro is unavailable, check for a configured
-local provider such as Piper. 4. If neither is available, explain that a
-speech engine is required and ask before installing/downloading model
-files. Do not silently switch to a cloud voice service. 5. Keep the
-provider behind a small adapter so the video pipeline does not depend on
-one TTS package.
+**Access:** the API key is never written into code, files, commits or
+chat. In cloud sessions the network proxy adds the key for
+`api.elevenlabs.io` (send any placeholder such as `sk_proxy` in the
+`xi-api-key` header); locally use `ELEVENLABS_API_KEY`. The key is
+stored in the user's cloud environment "minecraft-shorts". If the
+current session's environment refuses `api.elevenlabs.io`, move the
+session to that environment (the user approves the switch) instead of
+asking for the key in chat.
 
-Create a configuration file such as `tools/tts/config.json`:
+**Credits:** before generating, check the remaining characters with
+`GET https://api.elevenlabs.io/v1/user/subscription`
+(`character_limit - character_count`). A 60--90 s script costs about
+1,000--1,400 characters. Generate the full narration in one request; do
+not regenerate the whole script to fix one word (regenerate only the
+affected sentence and splice it in, if needed).
 
-``` json
-{
-  "provider": "kokoro",
-  "language": "en",
-  "voice": "af_heart",
-  "speed": 1.0,
-  "sample_rate": 24000,
-  "output": "work/voice_raw.wav"
-}
-```
+**Request:** `POST https://api.elevenlabs.io/v1/text-to-speech/wBXNqKUATyqu0RtYt25i?output_format=mp3_44100_128`
+with JSON body `{"text": <script.txt>, "model_id": "eleven_v4",
+"voice_settings": {"stability": 0.85, "similarity_boost": 0.5,
+"style": 0.0, "use_speaker_boost": true}}`. The adapter is
+`tools/tts/elevenlabs.py`.
 
-The example voice is only a starting point. Verify that the selected
-voice exists in the installed model version. If it does not, list
-available local voices and choose a suitable English voice; do not
-pretend an unavailable voice was selected.
+**No changes to the voice:** use the take exactly as ElevenLabs returns
+it.
+-   No speed-up or time-stretching (no 1.3×, no atempo).
+-   No pitch shift (no +4 semitones, no asetrate).
+-   No silence removal or pause cutting, inside or at the ends.
+-   The only allowed step is converting the MP3 to WAV for the pipeline
+    (`work/voice.wav`), sample rate and channels only. Loudness is set
+    on the final mix (Stage 9), not on the voice.
+-   The composition length follows the voice. If the take is too long
+    for 90 s, shorten the script, never the audio.
 
-**Voice direction** - Clear, natural, confident, documentary-style
-English. - Calm authority, conversational rather than theatrical. -
-Slight emphasis on the hook, important contrasts, and the final
-insight. - Avoid exaggerated announcer delivery, robotic pacing, and
-excessive emotional acting. - Keep the pronunciation of technical terms
-consistent. - Use a natural pace. Default speed is 1.0. Adjust only
-modestly, usually within 0.95--1.08, if the provider supports it and the
-result remains natural. - Do not automatically raise pitch or apply a
-fixed +4 semitone shift. - Do not remove every pause or breath. Short
-pauses help comprehension, especially after a difficult concept. - Trim
-accidental leading/trailing silence, but preserve natural phrasing.
+The script is plain spoken text. Do not add Kokoro-style tags
+(`[pause]`, `[slow]`, phoneme links) to an ElevenLabs script; they would
+be read aloud.
 
-**Audio outputs** - `work/voice_raw.wav`: raw TTS result. -
-`work/voice.wav`: cleaned final narration. - `work/voice_metadata.json`:
-provider, voice, speed, sample rate, duration, and any processing
-applied.
+**Audio outputs** - `work/voice_el.mp3`: raw ElevenLabs take. -
+`work/voice.wav`: the same take as WAV, otherwise unchanged. -
+`work/voice_metadata.json`: voice, voice_id, model, settings, characters
+used, duration, and the note "no processing".
 
 **Audio validation** - Check that the file exists, is non-empty, and has
 the expected duration. - Listen to or inspect the beginning, middle, and
@@ -890,9 +898,11 @@ Before delivery, all applicable items must be checked:
 -   [ ] Hook starts immediately and the ending answers the opening
     question.
 -   [ ] Storyboard is complete and aligned to the actual voice duration.
--   [ ] Narration was generated by a real configured TTS provider or
-    supplied by the user.
--   [ ] No ElevenLabs dependency or call was used.
+-   [ ] Narration was generated in ElevenLabs with Adam - Radio
+    Announcer (voice_id `wBXNqKUATyqu0RtYt25i`, `eleven_v4`, fixed
+    settings) or supplied by the user.
+-   [ ] The voice is unprocessed: no speed-up, pitch shift or pause
+    cutting.
 -   [ ] Word timings were checked against the audio.
 -   [ ] Every visual was created programmatically or explicitly supplied
     by the user.

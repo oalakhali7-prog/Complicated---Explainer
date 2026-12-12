@@ -1,5 +1,7 @@
 # Tools
 
+The narration comes from ElevenLabs (`tools/tts/elevenlabs.py`). Kokoro (`tools/tts/synth.py`) stays only as an option if the user asks for it.
+
 Model files are not committed. To set them up in a fresh environment:
 
 ```bash
@@ -17,15 +19,15 @@ tar xjf sherpa-onnx-zipformer-en-2023-06-26.tar.bz2 && rm sherpa-onnx-zipformer-
 
 Pipeline:
 
-1. `python3 tools/tts/synth.py work/script.txt` → `work/voice_raw.wav` (settings in `tools/tts/config.json`)
-2. Trim/pad with ffmpeg → `work/voice.wav`, 16 kHz copy → `work/voice16k.wav`
+1. `python3 tools/tts/elevenlabs.py work/script.txt` → `work/voice_el.mp3` + `work/voice.wav` (Adam - Radio Announcer, eleven_v4, no processing; `--check` shows credits)
+2. 16 kHz copy for alignment → `work/voice16k.wav`
 3. `python3 tools/align/align.py work/voice16k.wav work/script.txt work/words.json`
 4. `python3 tools/audio/sound.py` → `work/bed.wav` (procedural bed + effects)
 5. Mix + two-pass loudnorm (−15 LUFS, −1.5 dBTP) → `public/audio/mix.wav`
 6. `node tools/render/stills.mjs <dir> 0.5 <frames…>` for previews; `npx remotion render src/index.ts Microwave output/<slug>.mp4 --props='{"withAudio":true}'`
 7. `bash tools/qa/contact_sheet.sh output/<slug>.mp4`
 
-## Audio tags (narration script)
+## Audio tags (Kokoro only, not for ElevenLabs scripts)
 
 Tags in `work/script.txt` are interpreted by `tools/tts/tags.py`; captions and alignment use the text without tags.
 

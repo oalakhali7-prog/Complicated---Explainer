@@ -1,4 +1,5 @@
-"""Local TTS adapter (Kokoro) with simple audio tags.
+"""Local TTS adapter (Kokoro) with simple audio tags. Not the default: the
+channel uses ElevenLabs (tools/tts/elevenlabs.py). Use Kokoro only if the user asks.
 
 Usage: python tools/tts/synth.py <script.txt> [voice] [output.wav]
 
@@ -18,6 +19,7 @@ sys.path.insert(0, str(ROOT / "tools/tts"))
 from tags import parse  # noqa: E402
 
 cfg = json.loads((ROOT / "tools/tts/config.json").read_text())
+cfg = {**cfg.get("kokoro_fallback_only_if_user_asks", {}), "provider": "kokoro"} if cfg.get("provider") != "kokoro" else cfg
 if len(sys.argv) > 2 and sys.argv[2]:
     cfg["voice"] = sys.argv[2]
 text = (ROOT / sys.argv[1]).read_text().strip()

@@ -1,8 +1,8 @@
 # Complicated Things Explained Simple
 
-In diesem Repository liegt der Claude-Code-Skill `complicated-explainer-video`. Er ist für den Kanal „Complicated Things Explained Simple“ gedacht und beschreibt, wie Claude ein vertikales Erklärvideo von 45 bis 90 Sekunden produziert: Recherche, Skript, Sprachaufnahme mit einer lokalen TTS-Engine, Bilder komplett aus Code (Remotion, React, Three.js), Untertitel, Ton, Rendern als MP4 und eine Qualitätsprüfung am Ende.
+In diesem Repository liegt der Claude-Code-Skill `complicated-explainer-video`. Er ist für den Kanal „Complicated Things Explained Simple“ gedacht und beschreibt, wie Claude ein vertikales Erklärvideo von 45 bis 90 Sekunden produziert: Recherche, Skript, Sprachaufnahme in ElevenLabs mit der festen Stimme „Adam - Radio Announcer“ (unbearbeitet), Bilder komplett aus Code (Remotion, React, Three.js), Untertitel, Ton, Rendern als MP4 und eine Qualitätsprüfung am Ende.
 
-Stock-Footage, KI-generierte Bilder und ElevenLabs verwendet der Skill nicht.
+Stock-Footage und KI-generierte Bilder verwendet der Skill nicht.
 
 Die Erklärungen richten sich immer an ein neugieriges zwölfjähriges Kind: einfache Wörter, kurze Sätze, höchstens ein oder zwei Fachbegriffe, die sofort erklärt werden. Der Ton bleibt dabei auf Augenhöhe und die Fakten bleiben korrekt.
 
@@ -52,4 +52,4 @@ Der Skill installiert seine Werkzeuge erst während der Arbeit und fragt nach, b
 - Node.js für Remotion, React und Three.js
 - FFmpeg und ffprobe
 - Python für Hilfsskripte
-- eine lokale TTS-Engine, bevorzugt Kokoro, alternativ Piper
+- Zugang zu ElevenLabs: In Cloud-Sitzungen fügt der Netzwerk-Proxy der Umgebung „minecraft-shorts“ den Schlüssel ein, lokal die Umgebungsvariable `ELEVENLABS_API_KEY`

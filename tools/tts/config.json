@@ -1,8 +1,9 @@
 {
-  "provider": "kokoro",
-  "language": "en-us",
-  "voice": "af_heart",
-  "speed": 1.0,
-  "sample_rate": 24000,
-  "output": "work/voice_raw.wav"
+  "provider": "elevenlabs",
+  "voice": "Adam - Radio Announcer",
+  "voice_id": "wBXNqKUATyqu0RtYt25i",
+  "model": "eleven_v4",
+  "voice_settings": { "stability": 0.85, "similarity_boost": 0.5, "style": 0.0, "use_speaker_boost": true },
+  "processing": "none",
+  "kokoro_fallback_only_if_user_asks": { "voice": "af_heart", "language": "en-us", "speed": 1.0, "sample_rate": 24000, "output": "work/voice_raw.wav" }
 }
