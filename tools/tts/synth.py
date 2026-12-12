@@ -7,6 +7,7 @@ Audio tags (stripped before speech; see tools/tts/tags.py for the parser):
   [slow] / [fast]       speak the next sentence at speed 0.90 / 1.10
   [speed 0.95]          speak the next sentence at an explicit speed (0.8–1.2)
   [word](/phonemes/)    pronounce "word" with the given Kokoro phonemes
+Voice may be a blend: "am_puck*0.6+am_liam*0.4".
 A blank line between paragraphs gives a 0.35 s pause (unless a [pause] tag is there).
 """
 import json, sys, pathlib
@@ -26,8 +27,19 @@ if cfg["provider"] != "kokoro":
     sys.exit(f"provider {cfg['provider']} not implemented")
 from kokoro_onnx import Kokoro
 k = Kokoro(str(ROOT / "tools/tts/models/kokoro-v1.0.onnx"), str(ROOT / "tools/tts/models/voices-v1.0.bin"))
-if cfg["voice"] not in k.get_voices():
-    sys.exit(f"voice {cfg['voice']} not installed; available: {', '.join(k.get_voices())}")
+def resolve_voice(spec: str):
+    """'am_puck' or a blend like 'am_puck*0.6+am_liam*0.4' (weights are normalised)."""
+    parts = []
+    for item in spec.split("+"):
+        name, _, w = item.partition("*")
+        if name not in k.get_voices():
+            sys.exit(f"voice {name} not installed; available: {', '.join(k.get_voices())}")
+        parts.append((name, float(w or 1)))
+    if len(parts) == 1:
+        return parts[0][0]
+    tot = sum(w for _, w in parts)
+    return sum(k.get_voice_style(n) * (w / tot) for n, w in parts)
+voice = resolve_voice(cfg["voice"])
 lang = cfg.get("language", "en-us")
 if cfg["voice"].startswith("b") and lang == "en-us":
     lang = "en-gb"  # British voices get British phonemes
@@ -52,7 +64,7 @@ for seg in parse(text):
     ph = phonemes(seg["parts"])
     if not ph:
         continue
-    audio, sr = k.create(ph, voice=cfg["voice"], speed=speed, lang=lang, is_phonemes=True)
+    audio, sr = k.create(ph, voice=voice, speed=speed, lang=lang, is_phonemes=True)
     if log and log[-1].startswith("speech"):  # sentence split by a tag: keep a natural gap
         chunks.append(np.zeros(int(sr * 0.22), dtype=np.float32))
     chunks.append(audio.astype(np.float32))
