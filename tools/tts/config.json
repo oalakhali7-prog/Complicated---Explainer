@@ -1,0 +1,8 @@
+{
+  "provider": "kokoro",
+  "language": "en-us",
+  "voice": "af_heart",
+  "speed": 1.0,
+  "sample_rate": 24000,
+  "output": "work/voice_raw.wav"
+}

@@ -1,0 +1,43 @@
+import { buildCaptions, CaptionDef, Word } from "../../engine/captions";
+import words from "./words.json";
+
+const DEFS: CaptionDef[] = [
+  [6, "Most people think a microwave oven"],
+  [8, "is tuned to the exact frequency of *water.*"],
+  [2, "It *isn't.*"],
+  [6, "Water does have a *sweet spot,*"],
+  [6, "where it soaks up energy fastest."],
+  [3, "At room temperature,"],
+  [4, "that's around *20 gigahertz.*"],
+  [8, "Your oven runs at *2.45.*"],
+  [6, "So what's actually heating your food?"],
+  [5, "A water molecule is *lopsided.*"],
+  [5, "One end is slightly *negative,*"],
+  [4, "the other slightly *positive.*"],
+  [6, "Put it in an electric field,"],
+  [6, "and it turns to *line up.*"],
+  [3, "Inside the oven,"],
+  [6, "that field flips back and forth"],
+  [9, "about *two and a half billion* times a second."],
+  [7, "The molecules keep twisting to follow it."],
+  [7, "But they're tangled up with their neighbours,"],
+  [5, "so they *lag* and *jostle.*"],
+  [8, "All that tugging and bumping is the *heat.*"],
+  [6, "And missing the sweet spot *helps.*"],
+  [3, "Near *20 gigahertz,*"],
+  [8, "the outer layer would soak up almost everything."],
+  [5, "At *2.45,*"],
+  [7, "the waves get *a few centimetres* in"],
+  [3, "before they fade."],
+  [2, "One catch."],
+  [7, "The waves bounce around the metal box"],
+  [8, "and pile up into *hot* and *cold* spots."],
+  [5, "That's why the plate turns."],
+  [7, "So your microwave isn't tuned to water."],
+  [3, "*Lucky* for you."],
+  [3, "If it were,"],
+  [6, "dinner would *scorch* on the outside"],
+  [6, "long before the middle got warm."],
+];
+
+export const CAPTIONS = buildCaptions(words as Word[], DEFS);

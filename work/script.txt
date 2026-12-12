@@ -1,0 +1,15 @@
+Most people think a microwave oven is tuned to the exact frequency of water. It isn't.
+
+Water does have a sweet spot, where it soaks up energy fastest. At room temperature, that's around twenty gigahertz. Your oven runs at two point four five.
+
+So what's actually heating your food?
+
+A water molecule is lopsided. One end is slightly negative, the other slightly positive. Put it in an electric field, and it turns to line up.
+
+Inside the oven, that field flips back and forth about two and a half billion times a second. The molecules keep twisting to follow it. But they're tangled up with their neighbours, so they lag and jostle. All that tugging and bumping is the heat.
+
+And missing the sweet spot helps. Near twenty gigahertz, the outer layer would soak up almost everything. At two point four five, the waves get a few centimetres in before they fade.
+
+One catch. The waves bounce around the metal box and pile up into hot and cold spots. That's why the plate turns.
+
+So your microwave isn't tuned to water. Lucky for you. If it were, dinner would scorch on the outside long before the middle got warm.

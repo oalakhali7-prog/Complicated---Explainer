@@ -1,0 +1,13 @@
+node_modules/
+output/
+tools/tts/models/
+public/audio/
+public/generated/
+work/*.wav
+work/frames/
+work/preview/
+*.mp4
+.remotion/
+tools/align/models/
+work/voice16k.wav
+work/render.log

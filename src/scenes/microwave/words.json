@@ -1,0 +1,997 @@
+[
+ {
+  "word": "Most",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "people",
+  "start": 0.32,
+  "end": 0.64
+ },
+ {
+  "word": "think",
+  "start": 0.64,
+  "end": 0.84
+ },
+ {
+  "word": "a",
+  "start": 0.84,
+  "end": 1.0
+ },
+ {
+  "word": "microwave",
+  "start": 1.0,
+  "end": 1.72
+ },
+ {
+  "word": "oven",
+  "start": 1.72,
+  "end": 2.12
+ },
+ {
+  "word": "is",
+  "start": 2.12,
+  "end": 2.32
+ },
+ {
+  "word": "tuned",
+  "start": 2.32,
+  "end": 2.64
+ },
+ {
+  "word": "to",
+  "start": 2.64,
+  "end": 2.76
+ },
+ {
+  "word": "the",
+  "start": 2.76,
+  "end": 2.96
+ },
+ {
+  "word": "exact",
+  "start": 2.96,
+  "end": 3.36
+ },
+ {
+  "word": "frequency",
+  "start": 3.36,
+  "end": 4.0
+ },
+ {
+  "word": "of",
+  "start": 4.0,
+  "end": 4.2
+ },
+ {
+  "word": "water.",
+  "start": 4.2,
+  "end": 4.73
+ },
+ {
+  "word": "It",
+  "start": 4.8,
+  "end": 5.06
+ },
+ {
+  "word": "isn't.",
+  "start": 5.12,
+  "end": 5.65
+ },
+ {
+  "word": "Water",
+  "start": 5.8,
+  "end": 6.24
+ },
+ {
+  "word": "does",
+  "start": 6.24,
+  "end": 6.56
+ },
+ {
+  "word": "have",
+  "start": 6.56,
+  "end": 6.72
+ },
+ {
+  "word": "a",
+  "start": 6.72,
+  "end": 6.88
+ },
+ {
+  "word": "sweet",
+  "start": 6.88,
+  "end": 7.24
+ },
+ {
+  "word": "spot,",
+  "start": 7.24,
+  "end": 7.68
+ },
+ {
+  "word": "where",
+  "start": 7.68,
+  "end": 7.84
+ },
+ {
+  "word": "it",
+  "start": 7.84,
+  "end": 8.04
+ },
+ {
+  "word": "soaks",
+  "start": 8.04,
+  "end": 8.44
+ },
+ {
+  "word": "up",
+  "start": 8.44,
+  "end": 8.6
+ },
+ {
+  "word": "energy",
+  "start": 8.6,
+  "end": 9.12
+ },
+ {
+  "word": "fastest.",
+  "start": 9.12,
+  "end": 9.83
+ },
+ {
+  "word": "At",
+  "start": 9.92,
+  "end": 10.18
+ },
+ {
+  "word": "room",
+  "start": 10.24,
+  "end": 10.56
+ },
+ {
+  "word": "temperature,",
+  "start": 10.56,
+  "end": 11.24
+ },
+ {
+  "word": "that's",
+  "start": 11.24,
+  "end": 11.56
+ },
+ {
+  "word": "around",
+  "start": 11.56,
+  "end": 11.92
+ },
+ {
+  "word": "twenty",
+  "start": 11.92,
+  "end": 12.28
+ },
+ {
+  "word": "gigahertz.",
+  "start": 12.28,
+  "end": 13.08
+ },
+ {
+  "word": "Your",
+  "start": 13.08,
+  "end": 13.32
+ },
+ {
+  "word": "oven",
+  "start": 13.32,
+  "end": 13.72
+ },
+ {
+  "word": "runs",
+  "start": 13.72,
+  "end": 14.08
+ },
+ {
+  "word": "at",
+  "start": 14.08,
+  "end": 14.28
+ },
+ {
+  "word": "two",
+  "start": 14.28,
+  "end": 14.52
+ },
+ {
+  "word": "point",
+  "start": 14.52,
+  "end": 14.88
+ },
+ {
+  "word": "four",
+  "start": 14.88,
+  "end": 15.16
+ },
+ {
+  "word": "five.",
+  "start": 15.16,
+  "end": 15.56
+ },
+ {
+  "word": "So",
+  "start": 15.56,
+  "end": 15.82
+ },
+ {
+  "word": "what's",
+  "start": 15.96,
+  "end": 16.32
+ },
+ {
+  "word": "actually",
+  "start": 16.32,
+  "end": 16.8
+ },
+ {
+  "word": "heating",
+  "start": 16.8,
+  "end": 17.2
+ },
+ {
+  "word": "your",
+  "start": 17.2,
+  "end": 17.4
+ },
+ {
+  "word": "food?",
+  "start": 17.4,
+  "end": 17.84
+ },
+ {
+  "word": "A",
+  "start": 17.88,
+  "end": 18.05
+ },
+ {
+  "word": "water",
+  "start": 18.12,
+  "end": 18.48
+ },
+ {
+  "word": "molecule",
+  "start": 18.48,
+  "end": 19.12
+ },
+ {
+  "word": "is",
+  "start": 19.12,
+  "end": 19.28
+ },
+ {
+  "word": "lopsided.",
+  "start": 19.28,
+  "end": 20.13
+ },
+ {
+  "word": "One",
+  "start": 20.24,
+  "end": 20.59
+ },
+ {
+  "word": "end",
+  "start": 20.6,
+  "end": 20.88
+ },
+ {
+  "word": "is",
+  "start": 20.88,
+  "end": 21.04
+ },
+ {
+  "word": "slightly",
+  "start": 21.04,
+  "end": 21.52
+ },
+ {
+  "word": "negative,",
+  "start": 21.52,
+  "end": 22.16
+ },
+ {
+  "word": "the",
+  "start": 22.16,
+  "end": 22.32
+ },
+ {
+  "word": "other",
+  "start": 22.32,
+  "end": 22.6
+ },
+ {
+  "word": "slightly",
+  "start": 22.6,
+  "end": 23.24
+ },
+ {
+  "word": "positive.",
+  "start": 23.24,
+  "end": 24.0
+ },
+ {
+  "word": "Put",
+  "start": 24.0,
+  "end": 24.32
+ },
+ {
+  "word": "it",
+  "start": 24.32,
+  "end": 24.48
+ },
+ {
+  "word": "in",
+  "start": 24.48,
+  "end": 24.6
+ },
+ {
+  "word": "an",
+  "start": 24.6,
+  "end": 24.76
+ },
+ {
+  "word": "electric",
+  "start": 24.76,
+  "end": 25.36
+ },
+ {
+  "word": "field,",
+  "start": 25.36,
+  "end": 25.72
+ },
+ {
+  "word": "and",
+  "start": 25.72,
+  "end": 25.92
+ },
+ {
+  "word": "it",
+  "start": 25.92,
+  "end": 26.08
+ },
+ {
+  "word": "turns",
+  "start": 26.08,
+  "end": 26.44
+ },
+ {
+  "word": "to",
+  "start": 26.44,
+  "end": 26.6
+ },
+ {
+  "word": "line",
+  "start": 26.6,
+  "end": 26.96
+ },
+ {
+  "word": "up.",
+  "start": 26.96,
+  "end": 27.22
+ },
+ {
+  "word": "Inside",
+  "start": 27.36,
+  "end": 27.84
+ },
+ {
+  "word": "the",
+  "start": 27.84,
+  "end": 28.04
+ },
+ {
+  "word": "oven,",
+  "start": 28.04,
+  "end": 28.48
+ },
+ {
+  "word": "that",
+  "start": 28.48,
+  "end": 28.68
+ },
+ {
+  "word": "field",
+  "start": 28.68,
+  "end": 29.04
+ },
+ {
+  "word": "flips",
+  "start": 29.04,
+  "end": 29.48
+ },
+ {
+  "word": "back",
+  "start": 29.48,
+  "end": 29.68
+ },
+ {
+  "word": "and",
+  "start": 29.68,
+  "end": 29.84
+ },
+ {
+  "word": "forth",
+  "start": 29.84,
+  "end": 30.16
+ },
+ {
+  "word": "about",
+  "start": 30.16,
+  "end": 30.4
+ },
+ {
+  "word": "two",
+  "start": 30.4,
+  "end": 30.56
+ },
+ {
+  "word": "and",
+  "start": 30.56,
+  "end": 30.72
+ },
+ {
+  "word": "a",
+  "start": 30.72,
+  "end": 30.84
+ },
+ {
+  "word": "half",
+  "start": 30.84,
+  "end": 31.04
+ },
+ {
+  "word": "billion",
+  "start": 31.04,
+  "end": 31.52
+ },
+ {
+  "word": "times",
+  "start": 31.52,
+  "end": 31.84
+ },
+ {
+  "word": "a",
+  "start": 31.84,
+  "end": 32.0
+ },
+ {
+  "word": "second.",
+  "start": 32.0,
+  "end": 32.42
+ },
+ {
+  "word": "The",
+  "start": 32.42,
+  "end": 32.74
+ },
+ {
+  "word": "molecules",
+  "start": 32.74,
+  "end": 33.54
+ },
+ {
+  "word": "keep",
+  "start": 33.54,
+  "end": 33.74
+ },
+ {
+  "word": "twisting",
+  "start": 33.74,
+  "end": 34.22
+ },
+ {
+  "word": "to",
+  "start": 34.22,
+  "end": 34.42
+ },
+ {
+  "word": "follow",
+  "start": 34.42,
+  "end": 34.82
+ },
+ {
+  "word": "it.",
+  "start": 34.82,
+  "end": 35.08
+ },
+ {
+  "word": "But",
+  "start": 35.14,
+  "end": 35.34
+ },
+ {
+  "word": "they're",
+  "start": 35.34,
+  "end": 35.62
+ },
+ {
+  "word": "tangled",
+  "start": 35.62,
+  "end": 36.14
+ },
+ {
+  "word": "up",
+  "start": 36.14,
+  "end": 36.3
+ },
+ {
+  "word": "with",
+  "start": 36.3,
+  "end": 36.42
+ },
+ {
+  "word": "their",
+  "start": 36.42,
+  "end": 36.58
+ },
+ {
+  "word": "neighbours,",
+  "start": 36.58,
+  "end": 37.22
+ },
+ {
+  "word": "so",
+  "start": 37.22,
+  "end": 37.46
+ },
+ {
+  "word": "they",
+  "start": 37.46,
+  "end": 37.7
+ },
+ {
+  "word": "lag",
+  "start": 37.7,
+  "end": 38.05
+ },
+ {
+  "word": "and",
+  "start": 38.1,
+  "end": 38.34
+ },
+ {
+  "word": "jostle.",
+  "start": 38.34,
+  "end": 38.96
+ },
+ {
+  "word": "All",
+  "start": 38.98,
+  "end": 39.33
+ },
+ {
+  "word": "that",
+  "start": 39.46,
+  "end": 39.78
+ },
+ {
+  "word": "tugging",
+  "start": 39.78,
+  "end": 40.26
+ },
+ {
+  "word": "and",
+  "start": 40.26,
+  "end": 40.42
+ },
+ {
+  "word": "bumping",
+  "start": 40.42,
+  "end": 40.9
+ },
+ {
+  "word": "is",
+  "start": 40.9,
+  "end": 41.1
+ },
+ {
+  "word": "the",
+  "start": 41.1,
+  "end": 41.26
+ },
+ {
+  "word": "heat.",
+  "start": 41.26,
+  "end": 41.7
+ },
+ {
+  "word": "And",
+  "start": 41.7,
+  "end": 41.94
+ },
+ {
+  "word": "missing",
+  "start": 41.94,
+  "end": 42.34
+ },
+ {
+  "word": "the",
+  "start": 42.34,
+  "end": 42.54
+ },
+ {
+  "word": "sweet",
+  "start": 42.54,
+  "end": 42.94
+ },
+ {
+  "word": "spot",
+  "start": 42.94,
+  "end": 43.3
+ },
+ {
+  "word": "helps.",
+  "start": 43.3,
+  "end": 43.83
+ },
+ {
+  "word": "Near",
+  "start": 43.94,
+  "end": 44.26
+ },
+ {
+  "word": "twenty",
+  "start": 44.26,
+  "end": 44.66
+ },
+ {
+  "word": "gigahertz,",
+  "start": 44.66,
+  "end": 45.34
+ },
+ {
+  "word": "the",
+  "start": 45.34,
+  "end": 45.5
+ },
+ {
+  "word": "outer",
+  "start": 45.5,
+  "end": 45.82
+ },
+ {
+  "word": "layer",
+  "start": 45.82,
+  "end": 46.18
+ },
+ {
+  "word": "would",
+  "start": 46.18,
+  "end": 46.34
+ },
+ {
+  "word": "soak",
+  "start": 46.34,
+  "end": 46.7
+ },
+ {
+  "word": "up",
+  "start": 46.7,
+  "end": 46.9
+ },
+ {
+  "word": "almost",
+  "start": 46.9,
+  "end": 47.3
+ },
+ {
+  "word": "everything.",
+  "start": 47.3,
+  "end": 47.98
+ },
+ {
+  "word": "At",
+  "start": 47.98,
+  "end": 48.24
+ },
+ {
+  "word": "two",
+  "start": 48.46,
+  "end": 48.78
+ },
+ {
+  "word": "point",
+  "start": 48.78,
+  "end": 49.1
+ },
+ {
+  "word": "four",
+  "start": 49.1,
+  "end": 49.46
+ },
+ {
+  "word": "five,",
+  "start": 49.46,
+  "end": 49.9
+ },
+ {
+  "word": "the",
+  "start": 49.9,
+  "end": 50.1
+ },
+ {
+  "word": "waves",
+  "start": 50.1,
+  "end": 50.54
+ },
+ {
+  "word": "get",
+  "start": 50.54,
+  "end": 50.74
+ },
+ {
+  "word": "a",
+  "start": 50.74,
+  "end": 50.82
+ },
+ {
+  "word": "few",
+  "start": 50.82,
+  "end": 51.06
+ },
+ {
+  "word": "centimetres",
+  "start": 51.06,
+  "end": 51.78
+ },
+ {
+  "word": "in",
+  "start": 51.78,
+  "end": 51.98
+ },
+ {
+  "word": "before",
+  "start": 51.98,
+  "end": 52.3
+ },
+ {
+  "word": "they",
+  "start": 52.3,
+  "end": 52.54
+ },
+ {
+  "word": "fade.",
+  "start": 52.54,
+  "end": 52.98
+ },
+ {
+  "word": "One",
+  "start": 53.18,
+  "end": 53.53
+ },
+ {
+  "word": "catch.",
+  "start": 53.54,
+  "end": 54.07
+ },
+ {
+  "word": "The",
+  "start": 54.1,
+  "end": 54.34
+ },
+ {
+  "word": "waves",
+  "start": 54.34,
+  "end": 54.78
+ },
+ {
+  "word": "bounce",
+  "start": 54.78,
+  "end": 55.14
+ },
+ {
+  "word": "around",
+  "start": 55.14,
+  "end": 55.42
+ },
+ {
+  "word": "the",
+  "start": 55.42,
+  "end": 55.54
+ },
+ {
+  "word": "metal",
+  "start": 55.54,
+  "end": 55.86
+ },
+ {
+  "word": "box",
+  "start": 55.86,
+  "end": 56.18
+ },
+ {
+  "word": "and",
+  "start": 56.18,
+  "end": 56.34
+ },
+ {
+  "word": "pile",
+  "start": 56.34,
+  "end": 56.7
+ },
+ {
+  "word": "up",
+  "start": 56.7,
+  "end": 56.86
+ },
+ {
+  "word": "into",
+  "start": 56.86,
+  "end": 57.14
+ },
+ {
+  "word": "hot",
+  "start": 57.14,
+  "end": 57.38
+ },
+ {
+  "word": "and",
+  "start": 57.38,
+  "end": 57.58
+ },
+ {
+  "word": "cold",
+  "start": 57.58,
+  "end": 57.98
+ },
+ {
+  "word": "spots.",
+  "start": 57.98,
+  "end": 58.51
+ },
+ {
+  "word": "That's",
+  "start": 58.66,
+  "end": 59.1
+ },
+ {
+  "word": "why",
+  "start": 59.1,
+  "end": 59.3
+ },
+ {
+  "word": "the",
+  "start": 59.3,
+  "end": 59.5
+ },
+ {
+  "word": "plate",
+  "start": 59.5,
+  "end": 59.86
+ },
+ {
+  "word": "turns.",
+  "start": 59.86,
+  "end": 60.36
+ },
+ {
+  "word": "So",
+  "start": 60.36,
+  "end": 60.62
+ },
+ {
+  "word": "your",
+  "start": 60.68,
+  "end": 60.92
+ },
+ {
+  "word": "microwave",
+  "start": 60.92,
+  "end": 61.64
+ },
+ {
+  "word": "isn't",
+  "start": 61.64,
+  "end": 61.96
+ },
+ {
+  "word": "tuned",
+  "start": 61.96,
+  "end": 62.28
+ },
+ {
+  "word": "to",
+  "start": 62.28,
+  "end": 62.48
+ },
+ {
+  "word": "water.",
+  "start": 62.48,
+  "end": 63.01
+ },
+ {
+  "word": "Lucky",
+  "start": 63.08,
+  "end": 63.56
+ },
+ {
+  "word": "for",
+  "start": 63.56,
+  "end": 63.72
+ },
+ {
+  "word": "you.",
+  "start": 63.72,
+  "end": 64.07
+ },
+ {
+  "word": "If",
+  "start": 64.16,
+  "end": 64.4
+ },
+ {
+  "word": "it",
+  "start": 64.4,
+  "end": 64.6
+ },
+ {
+  "word": "were,",
+  "start": 64.6,
+  "end": 64.96
+ },
+ {
+  "word": "dinner",
+  "start": 64.96,
+  "end": 65.44
+ },
+ {
+  "word": "would",
+  "start": 65.44,
+  "end": 65.64
+ },
+ {
+  "word": "scorch",
+  "start": 65.64,
+  "end": 66.08
+ },
+ {
+  "word": "on",
+  "start": 66.08,
+  "end": 66.2
+ },
+ {
+  "word": "the",
+  "start": 66.2,
+  "end": 66.36
+ },
+ {
+  "word": "outside",
+  "start": 66.36,
+  "end": 66.92
+ },
+ {
+  "word": "long",
+  "start": 66.92,
+  "end": 67.2
+ },
+ {
+  "word": "before",
+  "start": 67.2,
+  "end": 67.44
+ },
+ {
+  "word": "the",
+  "start": 67.44,
+  "end": 67.56
+ },
+ {
+  "word": "middle",
+  "start": 67.56,
+  "end": 67.88
+ },
+ {
+  "word": "got",
+  "start": 67.88,
+  "end": 68.16
+ },
+ {
+  "word": "warm.",
+  "start": 68.16,
+  "end": 68.6
+ }
+]
