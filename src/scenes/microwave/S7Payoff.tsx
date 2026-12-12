@@ -24,7 +24,7 @@ export const S7Payoff: React.FC = () => {
     <AbsoluteFill>
       <Backdrop warm={0.3 * glow} />
       <ThreeCanvas width={width} height={height}>
-        <CameraRig position={[lerp(-1.6, -3.0, pull), lerp(0.6, 1.6, pull), lerp(10.4, 12.6, pull)]} target={[0, -0.9, 0]} fov={50} />
+        <CameraRig position={[lerp(-0.9, -1.8, pull), lerp(0.6, 1.6, pull), lerp(11.6, 13.2, pull)]} target={[0.15, -0.9, 0]} fov={50} />
         <StudioEnvironment intensity={0.55} />
         <ambientLight intensity={0.15} />
         <directionalLight position={[-4, 6, 6]} intensity={1.6} color="#dfe8ff" />

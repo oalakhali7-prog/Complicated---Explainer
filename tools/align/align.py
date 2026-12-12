@@ -67,6 +67,22 @@ for i in range(len(times)):
         s1 = times[j][0] if j < len(times) else dur
         n = j - i
         for k in range(n): times[i+k] = (s0 + (s1-s0)*k/n, s0 + (s1-s0)*(k+1)/n)
+# Snap to measured silences: ASR tends to place a word's first token inside the
+# pause before it. A word may not start inside a silence or end inside one.
+sil = []; run_start = None
+for i, q in enumerate(e < 0.006):
+    if q and run_start is None: run_start = i
+    if (not q or i == len(e) - 1) and run_start is not None:
+        if (i - run_start) * 0.02 >= 0.15: sil.append((run_start * 0.02, i * 0.02))
+        run_start = None
+snapped = 0
+for k, (a, b) in enumerate(times):
+    for s0_, s1_ in sil:
+        if s0_ <= a < s1_: a = s1_; snapped += 1
+        if s0_ < b <= s1_ and b - s0_ < s1_ - a: b = s0_
+    if b <= a: b = a + 0.12
+    times[k] = (a, b)
+print(f"silences {len(sil)}, word starts snapped {snapped}")
 out = [{"word": w, "start": round(t[0], 3), "end": round(t[1], 3)} for w, t in zip(script_words, times)]
 pathlib.Path(out_path).write_text(json.dumps(out, indent=1))
 exact = sum(1 for op in sm.get_opcodes() if op[0]=="equal" for _ in range(op[2]-op[1]))

@@ -1,0 +1,64 @@
+Detected differing memory amounts:
+Memory reported by CGroup: 8796093020674.95 MB
+Memory reported by /proc/meminfo MemAvailable: 15474.81 MB
+You might have inadvertently set the --memory flag of `docker run` to a value that is higher than the global Docker memory limit.
+Using the lower amount of memory for calculation.
+Bundling 6%
+Bundling 32%
+Bundling 54%
+Bundling 65%
+Bundling 71%
+Bundling 76%
+Bundling 81%
+Bundling 87%
+Bundling 92%
+Bundling 98%
+Bundling 100%
+Getting composition
+Detected differing memory amounts:
+Memory reported by CGroup: 8796093019892.19 MB
+Memory reported by /proc/meminfo MemAvailable: 14761.00 MB
+You might have inadvertently set the --memory flag of `docker run` to a value that is higher than the global Docker memory limit.
+Using the lower amount of memory for calculation.
+Composition          Microwave
+Codec                h264
+Output               work/seg2.mp4
+Concurrency          4x
+Rendered 0/839
+Detected differing memory amounts:
+Memory reported by CGroup: 8796093019844.96 MB
+Memory reported by /proc/meminfo MemAvailable: 14690.07 MB
+You might have inadvertently set the --memory flag of `docker run` to a value that is higher than the global Docker memory limit.
+Using the lower amount of memory for calculation.
+Detected differing memory amounts:
+Memory reported by CGroup: 8796093019841.60 MB
+Memory reported by /proc/meminfo MemAvailable: 14690.07 MB
+You might have inadvertently set the --memory flag of `docker run` to a value that is higher than the global Docker memory limit.
+Using the lower amount of memory for calculation.
+Detected differing memory amounts:
+Memory reported by CGroup: 8796093019840.26 MB
+Memory reported by /proc/meminfo MemAvailable: 14688.39 MB
+You might have inadvertently set the --memory flag of `docker run` to a value that is higher than the global Docker memory limit.
+Using the lower amount of memory for calculation.
+Detected differing memory amounts:
+Memory reported by CGroup: 8796093019812.38 MB
+Memory reported by /proc/meminfo MemAvailable: 14668.05 MB
+You might have inadvertently set the --memory flag of `docker run` to a value that is higher than the global Docker memory limit.
+Using the lower amount of memory for calculation.
+[Tab 0, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+[Tab 2, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+[Tab 1, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+[Tab 3, node_modules/three/build/three.core.js:2014] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead.
+Rendered 1/839, time remaining: 1h 9s
+Rendered 2/839, time remaining: 1h 1m 8s
+Rendered 3/839, time remaining: 40m 43s
+Rendered 4/839, time remaining: 33m 8s
+Rendered 5/839, time remaining: 26m 28s
+Rendered 6/839, time remaining: 22m 9s
+Rendered 7/839, time remaining: 19m 1s
+Rendered 8/839, time remaining: 17m 16s
+The browser crashed while rendering frame 1251, retrying 1 more times. Learn more about this error under https://www.remotion.dev/docs/target-closed
+The browser crashed while rendering frame 1252, retrying 1 more times. Learn more about this error under https://www.remotion.dev/docs/target-closed
+The browser crashed while rendering frame 1250, retrying 1 more times. Learn more about this error under https://www.remotion.dev/docs/target-closed
+The browser crashed while rendering frame 1249, retrying 1 more times. Learn more about this error under https://www.remotion.dev/docs/target-closed
+Killed previous browser and making new one

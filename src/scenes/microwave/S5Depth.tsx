@@ -84,8 +84,8 @@ export const S5Depth: React.FC = () => {
   const t = f / fps;
   const hi = useMemo(() => heatImage(0.06), []);
   const lo = useMemo(() => heatImage(1.3), []);
-  const p1 = ramp(f, at(CUE.near20) - 8, at(CUE.near20) + 8);
-  const h1 = ramp(f, at(45.5), at(48.0), Easing.out(Easing.quad));
+  const p1 = ramp(f, 4, 18); // food cross-section is shown right away; heat arrives at "near 20 GHz"
+  const h1 = ramp(f, at(CUE.near20), at(47.0), Easing.out(Easing.quad));
   const p2 = ramp(f, at(CUE.at245) - 8, at(CUE.at245) + 8);
   const h2 = ramp(f, at(CUE.fade), at(52.6), Easing.out(Easing.quad));
   return (

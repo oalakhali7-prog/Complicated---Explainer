@@ -59,12 +59,12 @@ def bell(dur=0.7, f0=1318.5):
     s = sum(g*np.sin(2*np.pi*f0*k*tt)*np.exp(-tt*d) for k, g, d in [(1, 1, 6), (2.76, 0.4, 9), (5.40, 0.2, 14), (8.93, 0.08, 20)])
     return s * np.minimum(1, tt/0.003) * np.clip((dur - tt)/0.15, 0, 1)
 
-add(click(), 4.80, 0.20)                       # strike "It isn't"
+add(click(), 5.02, 0.20)                       # strike "It isn't"
 add(whoosh(1.0), 5.30, 0.10, -0.2)             # to the chart
-add(click(0.06), 11.24, 0.08, -0.3)            # peak marker
-add(click(0.06), 13.08, 0.08, 0.3)             # oven marker
+add(click(0.06), 11.92, 0.08, -0.3)            # peak marker
+add(click(0.06), 13.28, 0.08, 0.3)             # oven marker
 add(whoosh(1.2), 15.05, 0.08, 0.2)             # to the molecule
-add(thump(0.8, 55), 24.0, 0.25)                # field switches on
+add(thump(0.8, 55), 24.3, 0.25)                # field switches on
 add(whoosh(1.0), 26.9, 0.07, -0.2)             # into the crowd
 # soft pulse each time the slowed field reverses (S4: ω = 2π·0.55 Hz from 28.48−0.2 s)
 t0 = 28.28

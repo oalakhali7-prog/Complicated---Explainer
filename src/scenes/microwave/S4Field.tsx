@@ -44,7 +44,7 @@ export const S4Field: React.FC = () => {
   const E = Math.sin(OMEGA * tf) * fieldOn;
   const jostle = ramp(f, at(CUE.tangled), at(CUE.tangled) + 30);
   const heat = ramp(f, at(CUE.twisting), at(CUE.heat) + 50, Easing.inOut(Easing.quad));
-  const label = ramp(f, at(30.1), at(30.1) + 12);
+  const label = ramp(f, at(30.4), at(30.4) + 12);
   const tag = ramp(f, at(CUE.twisting) - 15, at(CUE.twisting));
   const push = ramp(f, 0, 430, Easing.inOut(Easing.sin));
 
