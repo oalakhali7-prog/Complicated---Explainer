@@ -24,3 +24,16 @@ Pipeline:
 5. Mix + two-pass loudnorm (−15 LUFS, −1.5 dBTP) → `public/audio/mix.wav`
 6. `node tools/render/stills.mjs <dir> 0.5 <frames…>` for previews; `npx remotion render src/index.ts Microwave output/<slug>.mp4 --props='{"withAudio":true}'`
 7. `bash tools/qa/contact_sheet.sh output/<slug>.mp4`
+
+## Audio tags (narration script)
+
+Tags in `work/script.txt` are interpreted by `tools/tts/tags.py`; captions and alignment use the text without tags.
+
+| Tag | Effect |
+|---|---|
+| `[pause 0.8]` | 0.8 s of silence at this point |
+| `[slow]` / `[fast]` | next sentence at speed 0.90 / 1.10 |
+| `[speed 0.95]` | next sentence at an explicit speed (clamped to 0.8–1.2) |
+| `[gigahertz](/ɡˈɪɡəhˌɜɹts/)` | fixed pronunciation in Kokoro phonemes |
+
+Kokoro has no emotion tags (whisper, laugh, excited, …).

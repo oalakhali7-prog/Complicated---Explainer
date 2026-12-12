@@ -1,10 +1,23 @@
-"""Local TTS adapter. Usage: python tools/tts/synth.py work/script.txt [voice]"""
-import json, sys, pathlib, re
+"""Local TTS adapter (Kokoro) with simple audio tags.
+
+Usage: python tools/tts/synth.py <script.txt> [voice] [output.wav]
+
+Audio tags (stripped before speech; see tools/tts/tags.py for the parser):
+  [pause 0.8]           insert 0.8 s of silence here
+  [slow] / [fast]       speak the next sentence at speed 0.90 / 1.10
+  [speed 0.95]          speak the next sentence at an explicit speed (0.8–1.2)
+  [word](/phonemes/)    pronounce "word" with the given Kokoro phonemes
+A blank line between paragraphs gives a 0.35 s pause (unless a [pause] tag is there).
+"""
+import json, sys, pathlib
 import numpy as np, soundfile as sf
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "tools/tts"))
+from tags import parse  # noqa: E402
+
 cfg = json.loads((ROOT / "tools/tts/config.json").read_text())
-if len(sys.argv) > 2:
+if len(sys.argv) > 2 and sys.argv[2]:
     cfg["voice"] = sys.argv[2]
 text = (ROOT / sys.argv[1]).read_text().strip()
 out = ROOT / (sys.argv[3] if len(sys.argv) > 3 else cfg["output"])
@@ -14,16 +27,38 @@ if cfg["provider"] != "kokoro":
 from kokoro_onnx import Kokoro
 k = Kokoro(str(ROOT / "tools/tts/models/kokoro-v1.0.onnx"), str(ROOT / "tools/tts/models/voices-v1.0.bin"))
 if cfg["voice"] not in k.get_voices():
-    sys.exit(f"voice {cfg['voice']} not installed")
+    sys.exit(f"voice {cfg['voice']} not installed; available: {', '.join(k.get_voices())}")
+lang = cfg.get("language", "en-us")
+if cfg["voice"].startswith("b") and lang == "en-us":
+    lang = "en-gb"  # British voices get British phonemes
 
-# Synthesise paragraph by paragraph and join with a natural pause.
-paras = [p.strip() for p in re.split(r"\n\s*\n", text) if p.strip()]
-chunks = []
-for i, p in enumerate(paras):
-    audio, sr = k.create(p, voice=cfg["voice"], speed=cfg["speed"], lang=cfg["language"])
-    chunks.append(audio)
-    if i < len(paras) - 1:
-        chunks.append(np.zeros(int(sr * 0.35), dtype=audio.dtype))
+def phonemes(parts):
+    """parts: list of (text, phoneme_override_or_None) -> one phoneme string."""
+    out = []
+    for t, ph in parts:
+        if ph:
+            out.append(ph)
+        elif t.strip():
+            out.append(k.tokenizer.phonemize(t, lang))
+    return " ".join(p.strip() for p in out if p.strip())
+
+sr = cfg["sample_rate"]
+chunks, log = [], []
+for seg in parse(text):
+    if seg["type"] == "pause":
+        chunks.append(np.zeros(int(sr * seg["seconds"]), dtype=np.float32)); log.append(f"pause {seg['seconds']}")
+        continue
+    speed = cfg["speed"] * seg["speed"]
+    ph = phonemes(seg["parts"])
+    if not ph:
+        continue
+    audio, sr = k.create(ph, voice=cfg["voice"], speed=speed, lang=lang, is_phonemes=True)
+    if log and log[-1].startswith("speech"):  # sentence split by a tag: keep a natural gap
+        chunks.append(np.zeros(int(sr * 0.22), dtype=np.float32))
+    chunks.append(audio.astype(np.float32))
+    log.append(f"speech {len(audio)/sr:.2f}s speed {speed:.2f}")
 wav = np.concatenate(chunks)
 sf.write(out, wav, sr)
-print(f"{out} {len(wav)/sr:.2f}s voice={cfg['voice']} speed={cfg['speed']}")
+print(f"{out} {len(wav)/sr:.2f}s voice={cfg['voice']} lang={lang}")
+for line in log:
+    print("  ", line)

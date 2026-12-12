@@ -42,7 +42,9 @@ for i in range(len(asr)):
     nxt = asr[i+1][1] if i + 1 < len(asr) else dur
     asr[i][2] = min(nxt, asr[i][1] + max(0.12, 0.09 * len(asr[i][0]) + 0.08))
 
-script_words = re.findall(r"[A-Za-z0-9'’.,?!;:-]+", pathlib.Path(script_path).read_text())
+sys.path.insert(0, str(ROOT / "tools/tts"))
+from tags import spoken_text  # audio tags are not spoken words
+script_words = re.findall(r"[A-Za-z0-9'’.,?!;:-]+", spoken_text(pathlib.Path(script_path).read_text()))
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower().replace("’", "'"))
 sw = [norm(w) for w in script_words]; aw = [norm(w[0]) for w in asr]
 sm = difflib.SequenceMatcher(a=sw, b=aw, autojunk=False)
