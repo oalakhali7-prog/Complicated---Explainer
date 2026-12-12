@@ -16,6 +16,10 @@ A complete production workflow for short, cinematic explainers. The goal
 is to make a genuinely complicated idea understandable in 45--90 seconds
 without making it inaccurate, childish, or visually generic.
 
+**Reply language:** while working with this skill, always reply to the
+user in English (the videos are in English too), even if the user
+writes in German. Keep replies short and easy to follow.
+
 **Audience rule:** always explain as if to a curious 12-year-old. Every
 sentence must make sense to a 12-year-old on first listen. Use simple
 language, but never a babyish tone and never a false fact (see 1.1a).
