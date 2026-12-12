@@ -4,6 +4,8 @@ In diesem Repository liegt der Claude-Code-Skill `complicated-explainer-video`. 
 
 Stock-Footage, KI-generierte Bilder und ElevenLabs verwendet der Skill nicht.
 
+Die Erklärungen richten sich immer an ein neugieriges zwölfjähriges Kind: einfache Wörter, kurze Sätze, höchstens ein oder zwei Fachbegriffe, die sofort erklärt werden. Der Ton bleibt dabei auf Augenhöhe und die Fakten bleiben korrekt.
+
 ## Aufbau
 
 ```

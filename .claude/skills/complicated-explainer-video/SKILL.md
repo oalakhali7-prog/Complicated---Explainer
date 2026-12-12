@@ -15,6 +15,10 @@ A complete production workflow for short, cinematic explainers. The goal
 is to make a genuinely complicated idea understandable in 45--90 seconds
 without making it inaccurate, childish, or visually generic.
 
+**Audience rule:** always explain as if to a curious 12-year-old. Every
+sentence must make sense to a 12-year-old on first listen. Use simple
+language, but never a babyish tone and never a false fact (see 1.1a).
+
 **Core promise:** one difficult idea, explained clearly, with a strong
 visual model that makes the viewer understand something they could not
 picture before.
@@ -56,6 +60,36 @@ audio file exists.
     false statement just because it sounds punchier.
 -   The ending should deliver a clear mental model, consequence, or
     memorable answer---not a forced joke or arbitrary twist.
+
+### 1.1a Explain it to a 12-year-old
+
+The target listener is a smart, curious 12-year-old with no special
+knowledge. Simple words, not simple-minded content.
+
+-   Use everyday words a 12-year-old already knows. Prefer "soaks up"
+    over "absorbs", "shakes" over "oscillates", "pushes" over "exerts a
+    force". If a 12-year-old would have to ask "what does that mean?",
+    rewrite the sentence.
+-   Introduce at most one new technical word per video, or two if it is
+    unavoidable. Explain it the moment it appears, with something they
+    know ("a gigahertz means a billion times a second").
+-   Keep sentences short: usually under 15 words, one idea per sentence.
+-   Use few numbers. Keep only the one or two that carry the story, and
+    give them a meaning ("about 2.5 billion times a second, faster than
+    anything you could ever see").
+-   Build comparisons from a 12-year-old's world: school, sports,
+    games, phones, food, the playground, a crowded hallway.
+-   Show, then name: let the picture and the comparison do the work
+    before any technical label appears.
+-   Cut anything that only experts would miss. A detail stays only if
+    the main idea breaks without it.
+-   Do not talk down. No "kids", no "imagine you're a little molecule",
+    no baby talk. Speak to them as you would to a smart friend.
+-   Simple must still be true. If simplifying would make a statement
+    false, choose a different simple statement, or say plainly that it
+    is a simplified picture.
+-   On-screen titles, labels and charts follow the same rule: plain
+    words, no axis jargon, no unexplained units.
 
 ### 1.2 Accuracy outranks drama
 
@@ -317,8 +351,11 @@ deliver the payoff.
 
 **Script validation** Before voice generation, check: - Does the first
 line create a clear reason to keep watching? - Is the question being
-answered obvious? - Can a non-specialist follow every step on first
-listen? - Is there one central concept rather than several competing
+answered obvious? - Would a 12-year-old understand every sentence on
+first listen, without pausing or asking what a word means? Read each
+sentence and flag every word or number a 12-year-old might not know;
+replace it or explain it in the same breath. - Is there at most one or
+two new technical words, each explained immediately? - Is there one central concept rather than several competing
 ones? - Are all factual claims supported by `research.md`? - Does the
 analogy preserve the important relationship? - Does the ending answer
 the opening question? - Is the script within the duration target at a
@@ -847,8 +884,9 @@ Before delivery, all applicable items must be checked:
 
 -   [ ] Topic is focused on one central question.
 -   [ ] Important claims are recorded and supported in `research.md`.
--   [ ] Script is understandable, accurate, and 45--90 seconds at a
-    natural pace.
+-   [ ] Script is understandable to a 12-year-old on first listen
+    (plain words, short sentences, at most one or two explained
+    technical terms), accurate, and 45--90 seconds at a natural pace.
 -   [ ] Hook starts immediately and the ending answers the opening
     question.
 -   [ ] Storyboard is complete and aligned to the actual voice duration.
