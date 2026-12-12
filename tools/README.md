@@ -17,7 +17,7 @@ curl -LO https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sher
 tar xjf sherpa-onnx-zipformer-en-2023-06-26.tar.bz2 && rm sherpa-onnx-zipformer-en-2023-06-26.tar.bz2
 ```
 
-Pipeline:
+Pipeline (per video; the remote video uses `tools/audio/remote_bed.py` and composition `RemoteInfrared`):
 
 1. `python3 tools/tts/elevenlabs.py work/script.txt` → `work/voice_el.mp3` + `work/voice.wav` (Adam - Radio Announcer, eleven_v4, no processing; `--check` shows credits)
 2. 16 kHz copy for alignment → `work/voice16k.wav`

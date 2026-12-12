@@ -1,15 +1,9 @@
-Most people think a microwave oven is tuned to the exact frequency of water. It isn't.
+Point a TV remote at your phone's camera and press a button. On the screen, a little light flickers. Now look at the remote with your own eyes. Nothing. So what is the camera seeing that you can't?
 
-Water does have a sweet spot, where it soaks up energy fastest. At room temperature, that's around twenty gigahertz. Your oven runs at two point four five.
+Light travels as waves, and the length of the wave sets its color. Blue has short waves. Red has longer ones. Red is the longest your eyes can catch. Make the waves just a bit longer, and you get infrared. It's still light. Your eyes just don't react to it.
 
-So what's actually heating your food?
+The remote has a tiny light at the front that shines only infrared. Each button makes it flash a different pattern, like a code of quick blinks. A sensor on the TV reads the code.
 
-A water molecule is lopsided. One end is slightly negative, the other slightly positive. Put it in an electric field, and it turns to line up.
+Your phone's camera works differently from your eye. Its sensor can pick up some infrared, too. Many phones add a filter to block it, so if the back camera shows nothing, try the selfie camera. The camera has no color for infrared, so it usually shows up as a pale purple glow.
 
-Inside the oven, that field flips back and forth about two and a half billion times a second. The molecules keep twisting to follow it. But they're tangled up with their neighbours, so they lag and jostle. All that tugging and bumping is the heat.
-
-And missing the sweet spot helps. Near twenty gigahertz, the outer layer would soak up almost everything. At two point four five, the waves get a few centimetres in before they fade.
-
-One catch. The waves bounce around the metal box and pile up into hot and cold spots. That's why the plate turns.
-
-So your microwave isn't tuned to water. Lucky for you. If it were, dinner would scorch on the outside long before the middle got warm.
+So the remote was never dark. It was shining the whole time, in a color you can't see.
