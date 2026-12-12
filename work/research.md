@@ -1,27 +1,25 @@
-# Research: How a microwave oven actually heats food
+# Research: How noise-cancelling headphones make silence
 
-**Central question:** If a microwave oven isn't tuned to water's "natural frequency", what actually heats the food?
+**Central question:** How can headphones make things quieter by adding sound?
 
-**Viewer takeaway:** The oven's field flips billions of times a second, water molecules keep twisting to follow it while bumping into their neighbours, and that friction becomes heat. The frequency sits well below water's absorption peak, which is why the waves get a few centimetres into the food instead of being used up at the surface.
+**Viewer takeaway:** The headphones play a flipped copy of the noise; where the noise pushes the air, the copy pulls, so the two cancel at your ear. It works best on slow, deep hums because the copy always arrives a tiny bit late.
 
 ## Claims
 
 | # | Claim (plain language) | Source | What the source supports | Confidence / caveat |
 |---|---|---|---|---|
-| 1 | Household ovens run at about 2.45 GHz (2450 MHz). | FDA, "Microwave Ovens" https://www.fda.gov/radiation-emittingproducts/resourcesforyouradiationemittingproducts/ucm252762.htm | Magnetron produces microwaves at about 2450 MHz, absorbed by water, fats and sugars. | High. Some industrial ovens use 915 MHz; the script says "your oven". |
-| 2 | 2.45 GHz is not a resonance of water; the "tuned to water" story is a myth. | C. Baird, West Texas A&M, "Why are the microwaves in a microwave oven tuned to water?" https://www.wtamu.edu/~cbaird/sq/2014/10/15/why-are-the-microwaves-in-a-microwave-oven-tuned-to-water | No water resonance at 2.45 GHz; magnetron output is not a single sharp frequency; heating is dielectric. | High. |
-| 3 | Liquid water absorbs most strongly near 20 GHz at room temperature. | M. Chaplin, LSBU "Water and microwaves" https://water.lsbu.ac.uk/water/microwave_water.html ; arXiv 1612.01457 "Electromagnetic-radiation absorption of water" | Dielectric loss maximum about 20 GHz at room temperature, well above 2.45 GHz. | High. This is a broad relaxation (loss) peak, not a sharp resonance; the script calls it the point "where it soaks up energy fastest", not a resonance. Peak shifts up with temperature. |
-| 4 | Water molecules are polar and try to line up with an electric field; an alternating field keeps turning them, and the lag/friction with neighbours converts field energy into heat. | Wikipedia "Dielectric heating" https://en.wikipedia.org/wiki/Dielectric_heating ; Chaplin (LSBU) | Dipole rotation in an alternating field, energy dissipated as heat through molecular interactions. | High as a teaching model. Caveat: in liquid water molecules do not spin freely in sync; they are hydrogen-bonded and only partly reorient. Dissolved salts add ionic-conduction heating. Visual will be labelled "simplified". |
-| 5 | The field swings back and forth about 2.45 billion times per second. | Follows from 2.45 GHz = 2.45 × 10⁹ cycles/s. | Arithmetic. | High. Script says "about two and a half billion times a second". |
-| 6 | Because 2.45 GHz is below the absorption peak, energy penetrates a few centimetres into food rather than being absorbed right at the surface. | USDA FSIS, "Cooking Safely in the Microwave Oven" https://www.fsis.usda.gov/es/node/3532 (penetration ~1–1.5 in); Chaplin (LSBU) on lower frequency giving more penetration | Penetration ~2.5–3.8 cm; deeper pieces heat from the outer layer inward by conduction. | Medium-high. Exact depth depends on food. Script says "a few centimetres". The claim that a 20 GHz oven would heat only a thin surface layer follows from the much higher loss at 20 GHz (penetration depth in water of millimetres). The script does NOT claim 2.45 GHz was chosen for this reason; regulatory band allocation also played a role (Baird). |
-| 7 | Microwaves don't cook from the inside out. | Virginia Tech Extension FST-324 https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-324/FST-324.html | Myth stated as false. | High. Not used directly in the script, informs claim 6. |
-| 8 | Waves reflect inside the metal cavity and form standing waves: hot spots and cold spots. The turntable moves food through them. | TU Delft "Hot spots in the microwave" https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo49/demo49.html ; COMSOL blog https://www.comsol.com/blogs/why-does-a-microwave-heat-food-unevenly/ | Standing waves with nodes/antinodes; wavelength ≈ 12.2 cm; turntable averages, does not remove the pattern. | High. Hot-spot spacing is about half a wavelength (~6 cm) in a simple 1D picture; a real 3D cavity pattern is more complex, so the script says "a few centimetres apart". |
+| 1 | Sound is air being squeezed and stretched (pressure wave). | Standard physics; Wikipedia "Active noise control" https://en.wikipedia.org/wiki/Active_noise_control | Sound as pressure wave; ANC adds a second sound to cancel the first. | High |
+| 2 | ANC uses a microphone to hear outside noise, makes an inverted ("flipped") copy and plays it through the speaker. | Wikipedia "Noise-cancelling headphones" https://en.wikipedia.org/wiki/Noise-cancelling_headphones ; Explain That Stuff https://www.explainthatstuff.com/noisecancellingheadphones.html | Mic samples background noise; circuit makes anti-phase signal of same amplitude; played via driver. | High |
+| 3 | When a push meets an equal pull, they cancel (destructive interference). | Same as above | Anti-noise erases noise by destructive interference. | High. Cancellation is local (at the ear), not everywhere. |
+| 4 | A second microphone inside the cup checks what's left and the system keeps adjusting. | Explain That Stuff; SoundGuys https://www.soundguys.com/how-noise-cancelling-headphones-work-12380 | Error/feedback mic inside the earcup used to correct. | High for most modern ANC headphones (hybrid feed-forward + feedback). Not every model has both. Script says "many" implicitly: phrased as "a second microphone inside". Acceptable for hybrid designs, which are the common type. |
+| 5 | ANC works best on low, steady sounds like a plane's hum; roughly below ~1 kHz. | Wikipedia ANC; PopSci https://www.popsci.com/reviews/what-is-active-noise-canceling/ | Most effective on low-frequency repetitive noise (airplane hum), below about 1 kHz. | High (general), numbers vary by model. Not stated as a number in the script. |
+| 6 | Reason: the copy is always slightly late (processing delay). For long waves, being a little late barely matters; for short waves it ruins the match. | US patent 12165624; US patent 8848935 (low-latency ANC); Wikipedia ANC | Processing time small vs. one wavelength at low freq; non-negligible at high freq, can even add noise. | High. Simplified: wavelength/phase also varies across the ear at high freq. |
+| 7 | A deep hum's waves are longer than a person is tall. | Physics: wavelength = 343 m/s ÷ f. 100 Hz → 3.4 m. | Engine/cabin hum is mostly low frequency (~100 Hz range). | High for ~100 Hz. |
+| 8 | High sounds are blocked mostly by the ear cushions (passive isolation). | Wikipedia ANC; Noise-cancelling headphones | Passive isolation better for higher frequencies; headphones combine both. | High |
 
 ## Do not accidentally imply
-- That water has a sharp resonance at 20 GHz (it's a broad loss peak).
-- That molecules spin in neat unison like propellers. Show them wobbling, out of sync, colliding; tag the shot "simplified".
-- That 2.45 GHz was chosen *only* for penetration. Don't attribute design intent; say it's lucky/useful.
-- That microwaves cook from the inside out, or that they heat the whole volume evenly.
-- That the turntable removes hot spots. It moves food through them.
-- That microwaves make food radioactive (don't raise at all).
-- Hot-spot pattern is drawn schematically, not as a measured field map.
+- That the sound energy "disappears from the universe": the cancellation happens in the air at your ear.
+- That ANC blocks all sound or voices completely: it is weaker on high, sudden sounds.
+- That the flipped wave is a different "silent" sound: it is a real sound you could hear on its own.
+- That the delay is large: it's tiny, but for short waves even tiny is too much.
+- Wave pictures are a simplified drawing of air pressure over time, not literal shapes in the air.

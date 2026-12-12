@@ -1,26 +1,16 @@
-# Storyboard: Your microwave isn't tuned to water
+# Storyboard: noise-cancelling-headphones
 
-Composition 1080×1920, 30 fps, 2080 frames (69.33 s; narration 68.84 s + short hold).
-Timings come from the measured narration (words.json).
+Voice is placed 0.30 s into the video (no change to the take). Times below are video times. 30 fps, 2115 frames (70.5 s).
 
-## Palette
-- Background: near-black blue-grey `#0b0f14` → `#121a23`, soft vignette
-- Field / microwaves: cool cyan `#4cc9f0`
-- Heat: amber → orange-red `#ffb347` / `#ff6b35` / `#d62828`
-- Water molecule: oxygen coral `#e4572e`, hydrogen ivory `#f1efe7`
-- Text: off-white `#f4f1ea`; accent amber `#ffb347`
-- Emotional arc: cool and mysterious (myth) → clinical (chart) → warming (heat) → reassuring payoff
+**Palette:** night navy background (#0a0e1a → #18223d); noise = coral #ff6b4a; flipped copy = cyan #35d0e0; result/quiet = warm white #f4f1ea; caption accent = soft yellow #ffd166. Graphite + brushed metal headphones.
 
-Fonts: Space Grotesk (display), Inter (captions/labels), both OFL via @fontsource.
-
-| # | Time | Narration | Viewer must understand | Visual | Camera | Sound | Accuracy note |
+| # | Frames (s) | Narration | Viewer must understand | Visual | Camera | Sound | Accuracy note |
 |---|---|---|---|---|---|---|---|
-| 1 | 0.00–5.75 | "Most people think … It isn't." | The common story is wrong | 3D procedural microwave oven in a dark space, glowing interior. Title "Tuned to water?" Red strike at "It isn't" (4.8 s). | Slow push-in, slight orbit | Low hum, soft click at 4.8 s | none |
-| 2 | 5.75–15.55 | "Water does have a sweet spot … two point four five." | Water absorbs best near 20 GHz; ovens run at 2.45 GHz, well below | Debye-model loss curve for room-temp water on a log frequency axis (1–100 GHz). Curve draws on; peak marker "≈20 GHz" at 11.2 s; oven marker "2.45 GHz" at 13.1 s on the low flank | Gentle drift/zoom on the chart | Whoosh in | Broad loss peak (not a resonance). Curve labelled "simplified Debye model". |
-| 3 | 15.55–27.35 | "So what's actually heating … line up." | A water molecule is polar and turns in a field | 3D water molecule (104.5° bond angle), δ− at O, δ+ at H. At 24.0 s two field plates (+/−) and field lines; molecule rotates so its H side faces the − plate | Macro orbit, pull back when plates appear | Soft swell | Partial charges shown as δ−/δ+ |
-| 4 | 27.35–41.70 | "Inside the oven … is the heat." | Field flips billions of times/s; molecules lag, jostle → heat | Many molecules in a box; field arrow flips; molecules wobble after it with lag and jitter, colour warming blue→amber; label "2.45 billion cycles / s" and "shown ~10⁹× slower"; tag "simplified" | Medium shot, slow push-in | Rhythmic soft pulse following field flips, slowed | Real molecules don't rotate in sync; hydrogen-bonded. Tag on screen. |
-| 5 | 41.70–53.15 | "And missing the sweet spot … before they fade." | Off-peak frequency reaches deeper into food | Cross-section of a food block with cm ruler. 20 GHz: heat confined to a thin rim. 2.45 GHz: heat reaches a few cm | Static, framed diagram with slow zoom | Whoosh at swap | Schematic depths: ~mm vs a few cm (USDA 2.5–3.8 cm) |
-| 6 | 53.15–60.35 | "One catch … plate turns." | Standing waves make hot/cold spots; the turntable moves food through them | 3D cutaway oven floor with schematic hot/cold heat map; turntable with food rotates through it | Crane down to top view | Turntable hum | Pattern is schematic; turntable averages, doesn't remove pattern |
-| 7 | 60.35–69.33 | "So your microwave … middle got warm." | Takeaway: not tuned to water, and that's useful | Back to 3D oven from scene 1, warm glow. Line "Not tuned to water." then mini 20 GHz cross-section "scorched outside / cold middle". End card "A lucky mismatch." | Pull back | Soft bell at end | Consistent with claim 6 |
-
-Captions: phrase captions, lower-middle (centre ~y 1420), max 2 lines, accent colour on key terms (20 GHz, 2.45, heat, hot and cold).
+| 1 hook | 0–148 (0–4.9) | "These headphones make noise … How?" | The contradiction | 3D headphones floating; coral noise rings sweep past; labels "+ noise" (cyan) and "= silence?" | slow push-in + small orbit | plane hum loud-ish | — |
+| 2 wave | 148–379 (4.9–12.6) | "Sound is just air … sound wave" | Sound = air squeezed and stretched | Field of air dots compressing/stretching (longitudinal); "squeezed"/"stretched" tags; pressure line traced above, named "sound wave" last | static, slow drift | hum low | Dots are a simplified picture of air |
+| 3 copy | 379–712 (12.6–23.7) | "Picture the deep hum … flips it upside down" | Mic hears noise, chip makes flipped copy | Cutaway ear cup (2.5D): coral rings from a plane icon above; outer mic lights; red graph appears in panel; chip lights; cyan graph flips in | static diagram, subtle parallax | click on mic, click on chip, hum | Schematic, not a real circuit |
+| 4 cancel | 712–1182 (23.7–39.4) | "Where the noise pushes … Quiet." | Push meets pull → cancel → air barely moves | Red and cyan graphs stacked with scanner + PUSH/PULL arrows; then they slide together, a flat white sum line; air-dot strip below goes still | static | hum fades to nothing at "cancel out"; near silence at "Quiet." | Cancellation happens at the ear, not everywhere |
+| 5 check | 1182–1317 (39.4–43.9) | "A second microphone inside …" | It keeps correcting | Back to the cutaway; inner mic lights; small leftover wiggle shrinks; loop arrow back to chip | static | click | Hybrid ANC; not every model |
+| 6 late | 1317–1663 (43.9–55.4) | "But there's a catch … still lines up" | The copy is a bit late; for long waves it doesn't matter | Red + cyan wave with small shift ("a tiny bit late" bracket); switch to a long wave next to a "you" figure at the same scale; white sum nearly flat | slow pull-back | whoosh | Shift exaggerated; drawing not to exact scale of real delay |
+| 7 high | 1663–1918 (55.4–63.9) | "For quick, high sounds … instead" | Same lateness ruins short waves; cushions block those | Short waves, same shift → white leftover as big as the noise; then soft foam cushion squashes a short wave | static, slight push | two glass clinks at "clinking cups" | — |
+| 8 payoff | 1918–2115 (63.9–70.5) | "So the silence you hear … draw" | Silence = two sounds cancelling | 3D headphones again; coral and cyan glows pressing against each other; flat white line | slow orbit | pad resolves, soft tone | — |

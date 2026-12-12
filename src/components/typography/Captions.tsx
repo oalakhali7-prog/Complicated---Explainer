@@ -2,16 +2,16 @@ import { interpolate, useCurrentFrame, useVideoConfig, Easing } from "remotion";
 import { Caption } from "../../engine/captions";
 import { C, FONT_TEXT } from "../../config/brand";
 
-const renderText = (t: string) =>
+const renderText = (t: string, accent: string) =>
   t.split(/(\*[^*]+\*)/).map((part, i) =>
     part.startsWith("*") ? (
-      <span key={i} style={{ color: C.accent }}>{part.slice(1, -1)}</span>
+      <span key={i} style={{ color: accent }}>{part.slice(1, -1)}</span>
     ) : (
       <span key={i}>{part}</span>
     ),
   );
 
-export const Captions: React.FC<{ captions: Caption[] }> = ({ captions }) => {
+export const Captions: React.FC<{ captions: Caption[]; accent?: string }> = ({ captions, accent = C.accent }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = frame / fps;
@@ -30,7 +30,7 @@ export const Captions: React.FC<{ captions: Caption[] }> = ({ captions }) => {
           letterSpacing: -0.5, textWrap: "balance" as never,
         }}
       >
-        {renderText(cap.text)}
+        {renderText(cap.text, accent)}
       </div>
     </div>
   );

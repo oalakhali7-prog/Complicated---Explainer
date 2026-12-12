@@ -1,0 +1,43 @@
+import { buildCaptions, CaptionDef, Word } from "../../engine/captions";
+import words from "./words.json";
+
+const DEFS: CaptionDef[] = [
+  [4, "These headphones make *noise,*"],
+  [5, "so you can hear *silence.*"],
+  [1, "How?"],
+  [6, "Sound is just air being *squeezed*"],
+  [2, "and *stretched,*"],
+  [5, "over and over, very fast."],
+  [4, "That's a *sound wave.*"],
+  [7, "Picture the deep *hum* of a plane,"],
+  [4, "heading for your ear."],
+  [3, "A tiny *microphone*"],
+  [9, "on the outside of the headphone hears it first."],
+  [8, "A *chip* makes a copy of that wave,"],
+  [5, "but *flips it* upside down."],
+  [6, "Where the noise *pushes* the air,"],
+  [3, "the copy *pulls.*"],
+  [7, "Where the noise pulls, the copy *pushes.*"],
+  [9, "The speaker plays that flipped copy into your ear."],
+  [4, "The two waves meet,"],
+  [7, "and the pushes and pulls *cancel out.*"],
+  [7, "The air by your ear *barely moves.*"],
+  [1, "*Quiet.*"],
+  [7, "A second microphone inside checks what's left,"],
+  [5, "and keeps *fixing* the copy."],
+  [4, "But there's a catch."],
+  [8, "The copy is always *a tiny bit late.*"],
+  [7, "For a *deep hum,* that hardly matters."],
+  [4, "Its waves are *long,*"],
+  [5, "longer than you are tall,"],
+  [6, "so the copy still *lines up.*"],
+  [4, "For *quick, high* sounds,"],
+  [5, "like chatter or clinking cups,"],
+  [5, "being late *ruins the match.*"],
+  [9, "The soft *ear cushions* have to block those instead."],
+  [7, "So the silence you hear *isn't empty.*"],
+  [3, "It's *two sounds,*"],
+  [4, "fighting to *a draw.*"],
+];
+
+export const CAPTIONS = buildCaptions(words as Word[], DEFS);

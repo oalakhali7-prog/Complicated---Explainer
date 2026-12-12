@@ -1,15 +1,13 @@
-Most people think a microwave oven is tuned to the exact frequency of water. It isn't.
+These headphones make noise, so you can hear silence. How?
 
-Water does have a sweet spot, where it soaks up energy fastest. At room temperature, that's around twenty gigahertz. Your oven runs at two point four five.
+Sound is just air being squeezed and stretched, over and over, very fast. That's a sound wave.
 
-So what's actually heating your food?
+Picture the deep hum of a plane, heading for your ear. A tiny microphone on the outside of the headphone hears it first. A chip makes a copy of that wave, but flips it upside down. Where the noise pushes the air, the copy pulls. Where the noise pulls, the copy pushes.
 
-A water molecule is lopsided. One end is slightly negative, the other slightly positive. Put it in an electric field, and it turns to line up.
+The speaker plays that flipped copy into your ear. The two waves meet, and the pushes and pulls cancel out. The air by your ear barely moves. Quiet.
 
-Inside the oven, that field flips back and forth about two and a half billion times a second. The molecules keep twisting to follow it. But they're tangled up with their neighbours, so they lag and jostle. All that tugging and bumping is the heat.
+A second microphone inside checks what's left, and keeps fixing the copy.
 
-And missing the sweet spot helps. Near twenty gigahertz, the outer layer would soak up almost everything. At two point four five, the waves get a few centimetres in before they fade.
+But there's a catch. The copy is always a tiny bit late. For a deep hum, that hardly matters. Its waves are long, longer than you are tall, so the copy still lines up. For quick, high sounds, like chatter or clinking cups, being late ruins the match. The soft ear cushions have to block those instead.
 
-One catch. The waves bounce around the metal box and pile up into hot and cold spots. That's why the plate turns.
-
-So your microwave isn't tuned to water. Lucky for you. If it were, dinner would scorch on the outside long before the middle got warm.
+So the silence you hear isn't empty. It's two sounds, fighting to a draw.

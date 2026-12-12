@@ -22,10 +22,12 @@ Pipeline:
 1. `python3 tools/tts/elevenlabs.py work/script.txt` → `work/voice_el.mp3` + `work/voice.wav` (Adam - Radio Announcer, eleven_v4, no processing; `--check` shows credits)
 2. 16 kHz copy for alignment → `work/voice16k.wav`
 3. `python3 tools/align/align.py work/voice16k.wav work/script.txt work/words.json`
-4. `python3 tools/audio/sound.py` → `work/bed.wav` (procedural bed + effects)
+4. `python3 tools/audio/<video>_sound.py` (e.g. `anc_sound.py`; `sound.py` is the microwave one) → `work/bed.wav` (procedural bed + effects, needs numpy, scipy, soundfile)
 5. Mix + two-pass loudnorm (−15 LUFS, −1.5 dBTP) → `public/audio/mix.wav`
-6. `node tools/render/stills.mjs <dir> 0.5 <frames…>` for previews; `npx remotion render src/index.ts Microwave output/<slug>.mp4 --props='{"withAudio":true}'`
-7. `bash tools/qa/contact_sheet.sh output/<slug>.mp4`
+6. `COMP=<id> node tools/render/stills.mjs <dir> 0.5 <frames…>` for previews; `npx remotion render src/index.ts <id> output/<slug>.mp4 --props='{"withAudio":true}'`
+7. `TIMES="…" bash tools/qa/contact_sheet.sh output/<slug>.mp4`
+
+Finished videos keep their work files in `work/archive/<slug>/`.
 
 ## Audio tags (Kokoro only, not for ElevenLabs scripts)
 
