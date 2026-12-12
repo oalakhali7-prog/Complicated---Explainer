@@ -87,7 +87,7 @@ export const S4Sensor: React.FC = () => {
     <AbsoluteFill>
       <Backdrop top={P.bgTop} bottom={P.bgBottom} />
       <ThreeCanvas width={width} height={height}>
-        <CameraRig position={[0, lerp(0.6, 0.9, push), lerp(16.5, 15.2, push)]} target={[0, 1.75, 0]} fov={42} />
+        <CameraRig position={[0, lerp(0.6, 0.9, push), lerp(16.5, 15.2, push)]} target={[0, 1.15, 0]} fov={42} />
         <StudioEnvironment intensity={0.5} />
         <ambientLight intensity={0.2} />
         <directionalLight position={[-3, 5, 6]} intensity={2.2} />

@@ -101,7 +101,7 @@ export const S2Spectrum: React.FC = () => {
           <text x={crest0 + lam / 2} y={WAVE_Y - AMP - 62} fill={P.text} fontFamily={FONT_TEXT} fontWeight={700} fontSize={34} textAnchor="middle">one wave</text>
         </g>
         {/* colour word under the wave */}
-        <text x={540} y={WAVE_Y + AMP + 90} fill={waveColor} fontFamily={FONT_DISPLAY} fontWeight={700} fontSize={60} textAnchor="middle"
+        <text x={540} y={WAVE_Y + AMP + 90} fill={waveColor} style={{ filter: "brightness(1.7) saturate(0.8)" }} fontFamily={FONT_DISPLAY} fontWeight={700} fontSize={60} textAnchor="middle"
           opacity={ramp(f, at(CUE.blue) - 4, at(CUE.blue) + 8) * (1 - ramp(f, at(CUE.redLongest) - 6, at(CUE.redLongest) + 4)) + ramp(f, at(CUE.infrared), at(CUE.infrared) + 10)}>
           {nm < 470 ? "blue: short waves" : nm < 650 ? "" : nm < 705 ? "red: longer waves" : "infrared: even longer"}
         </text>
