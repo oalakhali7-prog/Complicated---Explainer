@@ -11,4 +11,4 @@
 | Captions | DONE |
 | Sound bed, SFX, mix | DONE (−15.0 LUFS, −1.5 dBTP) |
 | Preview stills + fixes | DONE (3 rounds) |
-| Final render + QA | IN PROGRESS |
+| Final render + QA | DONE (see qa.md) |
