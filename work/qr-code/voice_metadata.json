@@ -1,0 +1,16 @@
+{
+ "provider": "elevenlabs",
+ "voice": "Adam - Radio Announcer",
+ "voice_id": "wBXNqKUATyqu0RtYt25i",
+ "model": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.85,
+  "similarity_boost": 0.5,
+  "style": 0.0,
+  "use_speaker_boost": true
+ },
+ "characters": 1129,
+ "credits_left_before": 21753,
+ "duration_s": 71.04,
+ "processing": "none (MP3 -> WAV conversion only)"
+}
