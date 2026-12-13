@@ -8,8 +8,8 @@
 | Word timings (words.json) | DONE |
 | Storyboard | DONE |
 | Real QR code + decode checks | DONE |
-| Scenes | IN PROGRESS |
-| Captions | TODO |
-| Sound + mix | TODO |
-| Preview, contact sheet, fixes | TODO |
-| Final render + QA | TODO |
+| Scenes | DONE |
+| Captions | DONE |
+| Sound + mix | DONE (−15.0 LUFS, −1.4 dBFS peak) |
+| Preview, contact sheet, fixes | DONE |
+| Final render + QA | DONE (see qa.md) |
