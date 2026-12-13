@@ -1,0 +1,18 @@
+export const P = {
+  navy0: "#050d17",
+  navy1: "#0e2236",
+  ice: "#9fe7ff",
+  iceDeep: "#5cc8f0",
+  frost: "#eef8ff",
+  water: "#2f7fb8",
+  waterDeep: "#123a5c",
+  wax: "#f2c46b",
+  waxSolid: "#fbe6b4",
+  iron: "#ff7a2e",
+  ironSolid: "#4a4d52",
+  fish: "#ff8a5b",
+  text: "#f4f8fb",
+  dim: "#93a9bb",
+  accent: "#9fe7ff",
+  warn: "#ff6b6b",
+};

@@ -12,3 +12,8 @@ tools/align/models/
 work/voice16k.wav
 work/render.log
 work/*.log
+work/*/*.wav
+work/*/*.mp3
+work/*/preview/
+work/*/sheet*.jpg
+work/*/*.log

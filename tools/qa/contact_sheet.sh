@@ -3,7 +3,8 @@
 set -euo pipefail
 IN=$1; OUT=${2:-${IN%.mp4}_contact-sheet.jpg}
 TMP=$(mktemp -d)
-TIMES=(0.5 3.0 5.2 6.3 10.5 14.5 16.1 21.0 26.5 27.9 31.0 36.0 40.5 42.2 46.5 52.0 53.7 56.0 59.5 60.9 65.5 69.0)
+# Override with TIMES="0.5 3 ..." for another video; default = microwave video.
+read -r -a TIMES <<< "${TIMES:-0.5 3.0 5.2 6.3 10.5 14.5 16.1 21.0 26.5 27.9 31.0 36.0 40.5 42.2 46.5 52.0 53.7 56.0 59.5 60.9 65.5 69.0}"
 i=0
 for t in "${TIMES[@]}"; do
   ffmpeg -v error -ss "$t" -i "$IN" -frames:v 1 -vf "scale=270:480,drawtext=text='${t}s':x=8:y=8:fontsize=22:fontcolor=white:box=1:boxcolor=black@0.6" "$TMP/$(printf %03d $i).jpg"
