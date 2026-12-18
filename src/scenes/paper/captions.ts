@@ -1,0 +1,40 @@
+import { buildCaptions, CaptionDef, Word } from "../../engine/captions";
+import words from "./words.json";
+
+const DEFS: CaptionDef[] = [
+  [9, "Fold a sheet of paper in half *42* times,"],
+  [6, "and it would reach the *Moon.*"],
+  [3, "But try it,"],
+  [9, "and you'll probably get *stuck* at about *seven* folds."],
+  [6, "So why does something so thin"],
+  [5, "get so *thick,* so *fast?*"],
+  [5, "Every fold *doubles* the stack."],
+  [4, "One layer becomes *two.*"],
+  [5, "*Two* become *four.* Then *eight.*"],
+  [3, "After seven folds,"],
+  [7, "you're holding *128* layers."],
+  [7, "That's about as thick as a *notebook.*"],
+  [4, "And here's the *catch.*"],
+  [9, "Each fold also makes the paper *half as long.*"],
+  [7, "So the stack gets *thicker* and *shorter*"],
+  [4, "at the same time."],
+  [9, "The bend has to wrap around the whole stack,"],
+  [6, "and that curve *eats up paper.*"],
+  [4, "Soon the paper is"],
+  [7, "too *short* and too *thick* to bend."],
+  [7, "A high school student named *Britney Gallivan*"],
+  [4, "worked out the math."],
+  [5, "To fold paper *12* times,"],
+  [7, "she used one strip of tissue paper"],
+  [5, "more than *a kilometer* long."],
+  [7, "Now imagine the doubling could keep going."],
+  [2, "*23* folds:"],
+  [9, "about as tall as the *tallest building* on Earth."],
+  [2, "*42* folds:"],
+  [3, "past the *Moon.*"],
+  [6, "That's the strange thing about *doubling.*"],
+  [7, "It looks *tiny* for a long time."],
+  [4, "Then, suddenly, it's *huge.*"],
+];
+
+export const CAPTIONS = buildCaptions(words as Word[], DEFS);

@@ -1,26 +1,14 @@
-# Storyboard: Your microwave isn't tuned to water
+# Storyboard: paper-folding-doubling
 
-Composition 1080×1920, 30 fps, 2080 frames (69.33 s; narration 68.84 s + short hold).
-Timings come from the measured narration (words.json).
+Audio: 68.56 s (ElevenLabs, unprocessed). Composition: 2088 frames (69.6 s) at 30 fps.
+Palette: deep ink navy background (#0b1120 → #18233a), paper cream (#f3ead8), gold accent for numbers (#ffc857), coral for "paper used up" (#ff6b5a), moon silver (#d5dbe4). Calm, night-desk mood that turns cosmic.
 
-## Palette
-- Background: near-black blue-grey `#0b0f14` → `#121a23`, soft vignette
-- Field / microwaves: cool cyan `#4cc9f0`
-- Heat: amber → orange-red `#ffb347` / `#ff6b35` / `#d62828`
-- Water molecule: oxygen coral `#e4572e`, hydrogen ivory `#f1efe7`
-- Text: off-white `#f4f1ea`; accent amber `#ffb347`
-- Emotional arc: cool and mysterious (myth) → clinical (chart) → warming (heat) → reassuring payoff
-
-Fonts: Space Grotesk (display), Inter (captions/labels), both OFL via @fontsource.
-
-| # | Time | Narration | Viewer must understand | Visual | Camera | Sound | Accuracy note |
+| # | Frames (s) | Narration | Viewer must get | Visual | Camera | Sound | Accuracy note |
 |---|---|---|---|---|---|---|---|
-| 1 | 0.00–5.75 | "Most people think … It isn't." | The common story is wrong | 3D procedural microwave oven in a dark space, glowing interior. Title "Tuned to water?" Red strike at "It isn't" (4.8 s). | Slow push-in, slight orbit | Low hum, soft click at 4.8 s | none |
-| 2 | 5.75–15.55 | "Water does have a sweet spot … two point four five." | Water absorbs best near 20 GHz; ovens run at 2.45 GHz, well below | Debye-model loss curve for room-temp water on a log frequency axis (1–100 GHz). Curve draws on; peak marker "≈20 GHz" at 11.2 s; oven marker "2.45 GHz" at 13.1 s on the low flank | Gentle drift/zoom on the chart | Whoosh in | Broad loss peak (not a resonance). Curve labelled "simplified Debye model". |
-| 3 | 15.55–27.35 | "So what's actually heating … line up." | A water molecule is polar and turns in a field | 3D water molecule (104.5° bond angle), δ− at O, δ+ at H. At 24.0 s two field plates (+/−) and field lines; molecule rotates so its H side faces the − plate | Macro orbit, pull back when plates appear | Soft swell | Partial charges shown as δ−/δ+ |
-| 4 | 27.35–41.70 | "Inside the oven … is the heat." | Field flips billions of times/s; molecules lag, jostle → heat | Many molecules in a box; field arrow flips; molecules wobble after it with lag and jitter, colour warming blue→amber; label "2.45 billion cycles / s" and "shown ~10⁹× slower"; tag "simplified" | Medium shot, slow push-in | Rhythmic soft pulse following field flips, slowed | Real molecules don't rotate in sync; hydrogen-bonded. Tag on screen. |
-| 5 | 41.70–53.15 | "And missing the sweet spot … before they fade." | Off-peak frequency reaches deeper into food | Cross-section of a food block with cm ruler. 20 GHz: heat confined to a thin rim. 2.45 GHz: heat reaches a few cm | Static, framed diagram with slow zoom | Whoosh at swap | Schematic depths: ~mm vs a few cm (USDA 2.5–3.8 cm) |
-| 6 | 53.15–60.35 | "One catch … plate turns." | Standing waves make hot/cold spots; the turntable moves food through them | 3D cutaway oven floor with schematic hot/cold heat map; turntable with food rotates through it | Crane down to top view | Turntable hum | Pattern is schematic; turntable averages, doesn't remove pattern |
-| 7 | 60.35–69.33 | "So your microwave … middle got warm." | Takeaway: not tuned to water, and that's useful | Back to 3D oven from scene 1, warm glow. Line "Not tuned to water." then mini 20 GHz cross-section "scorched outside / cold middle". End card "A lucky mismatch." | Pull back | Soft bell at end | Consistent with claim 6 |
-
-Captions: phrase captions, lower-middle (centre ~y 1420), max 2 lines, accent colour on key terms (20 GHz, 2.45, heat, hot and cold).
+| 1 | 0–138 (0–4.6) | "Fold a sheet… reach the Moon." | The promise: 42 folds → Moon | 3D A4 sheet on a dark desk folds twice; a gold beam shoots up to a procedural 3D Moon; "42 folds" title | Top-down → tilt/crane up along the beam to the Moon | paper creases, rising whoosh, soft low hit on "Moon" | Thought experiment |
+| 2 | 138–390 (4.6–13.0) | "But try it… so thick, so fast?" | Real paper gets stuck near 7 | Same 3D sheet folds 3→7 with counter; 8th fold springs back, red "stuck"; question card | Medium 3/4 view, slow push-in on the fat little block | crease per fold, dull thud on fail | Paper thickness to scale (0.1 mm, A4) |
+| 3 | 390–765 (13.0–25.5) | "Every fold doubles… thick as a notebook." | Doubling: 1, 2, 4, 8 … 128 | 2D side-view stack of layers, big gold counter; bracket "≈ 1.3 cm" next to a notebook outline | Static diagram, layers grow up from a baseline | soft tick per doubling | Side view, layer count exact |
+| 4 | 765–1257 (25.5–41.9) | "And here's the catch… too thick to bend." | Half as long + twice as thick; the bend uses up paper | 2D strip morphing: length halves, thickness doubles (k=0→4); then zoom on a folded end: nested U-shaped layers, bend parts in coral (outer layers need more); final fat block with failed bend arrow | Diagram, push into the fold end | whoosh into the close-up | Thickness exaggerated (labelled) |
+| 5 | 1257–1530 (41.9–51.0) | "A high school student… a kilometer long." | Proof: 12 folds needed a >1 km strip | 3D: one long tissue strip on a dark plain, distance posts 0 m / 500 m / 1 km / 1.2 km fading into fog; name card + "12 folds" | Low tracking shot along the strip, rising | airy whoosh | Guinness: 1,219 m strip, Jan 2002 |
+| 6 | 1530–1835 (51.0–61.2) | "Now imagine… past the Moon." | Doubling with no limit: 23 folds ≈ tallest building, 42 ≈ past the Moon | 2D "pull-back" zoom: the stack stays the same size on screen while the world shrinks: notebook, person, generic tower (828 m), Earth curve, Moon; fold counter + height readout | Continuous logarithmic pull-back | rising tone, hit at 42 | Assumes 0.1 mm paper (on screen); Earth/Moon drawn enlarged (labelled) |
+| 7 | 1835–2088 (61.2–69.6) | "That's the strange thing… it's huge." | Doubling looks flat, then explodes | 2D graph of height vs folds (linear scale), pen draws a flat line for most of the way then shoots up near the end | Static chart | soft resolving chord | Linear axis, real values |

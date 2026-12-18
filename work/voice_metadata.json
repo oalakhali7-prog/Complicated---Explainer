@@ -1,15 +1,16 @@
 {
- "provider": "kokoro (kokoro-onnx 0.6.1, model v1.0)",
- "voice": "af_heart",
- "language": "en-us",
- "speed": 1.0,
- "sample_rate": 24000,
- "raw_duration_s": 68.434,
- "final_duration_s": 68.837,
- "processing": [
-  "paragraphs synthesised separately, joined with 0.35 s pauses",
-  "leading/trailing silence trimmed at -50 dB",
-  "150 ms lead-in, 400 ms tail pad"
- ],
- "alignment": "sherpa-onnx zipformer-en-2023-06-26 token timestamps mapped to script words (191/199 exact, 8 spelling/split variants mapped)"
+ "provider": "elevenlabs",
+ "voice": "Adam - Radio Announcer",
+ "voice_id": "wBXNqKUATyqu0RtYt25i",
+ "model": "eleven_v4",
+ "voice_settings": {
+  "stability": 0.85,
+  "similarity_boost": 0.5,
+  "style": 0.0,
+  "use_speaker_boost": true
+ },
+ "characters": 1028,
+ "credits_left_before": 20867,
+ "duration_s": 68.56,
+ "processing": "none (MP3 -> WAV conversion only)"
 }

@@ -1,13 +1,10 @@
-# Script: Your microwave isn't tuned to water
+# Why you can't fold paper more than 7 times
 
-- Words: 199
-- Measured narration: 68.8 s (Kokoro af_heart, speed 1.0)
-- Structure: myth hook → the real absorption peak → polar molecule → flipping field and lag = heat → why being off-peak helps (penetration) → standing waves and the turntable → payoff
+- Slug: `paper-folding-doubling`
+- Core question: Why does folding a sheet in half get impossible so fast?
+- Words: 187 · target ~70 s at a natural pace
+- Structure: hook (Moon) → problem (stuck at 7) → doubling (layers) → the catch (half as long, curve eats paper) → proof (Gallivan, 12 folds, >1 km strip) → payoff (23 folds = tallest building, 42 = Moon) → takeaway (doubling).
+- Technical words: none beyond "doubling".
 
 ## Narration
-(see script.txt, used verbatim for TTS)
-
-## Notes
-- "two point four five" means 2.45 GHz; the spoken unit is set up in the previous sentence.
-- "flips back and forth about two and a half billion times a second" = 2.45 × 10⁹ cycles/s.
-- "Lucky for you" deliberately doesn't claim the frequency was chosen for penetration (research.md, claim 6).
+See `script.txt` (plain spoken text, sent to ElevenLabs as is).

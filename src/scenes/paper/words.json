@@ -1,0 +1,937 @@
+[
+ {
+  "word": "Fold",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "a",
+  "start": 0.28,
+  "end": 0.4
+ },
+ {
+  "word": "sheet",
+  "start": 0.4,
+  "end": 0.64
+ },
+ {
+  "word": "of",
+  "start": 0.64,
+  "end": 0.8
+ },
+ {
+  "word": "paper",
+  "start": 0.8,
+  "end": 1.12
+ },
+ {
+  "word": "in",
+  "start": 1.12,
+  "end": 1.32
+ },
+ {
+  "word": "half",
+  "start": 1.32,
+  "end": 1.68
+ },
+ {
+  "word": "forty-two",
+  "start": 1.68,
+  "end": 2.44
+ },
+ {
+  "word": "times,",
+  "start": 2.44,
+  "end": 2.88
+ },
+ {
+  "word": "and",
+  "start": 2.88,
+  "end": 3.08
+ },
+ {
+  "word": "it",
+  "start": 3.08,
+  "end": 3.24
+ },
+ {
+  "word": "would",
+  "start": 3.24,
+  "end": 3.44
+ },
+ {
+  "word": "reach",
+  "start": 3.44,
+  "end": 3.76
+ },
+ {
+  "word": "the",
+  "start": 3.76,
+  "end": 3.96
+ },
+ {
+  "word": "Moon.",
+  "start": 3.96,
+  "end": 4.34
+ },
+ {
+  "word": "But",
+  "start": 4.68,
+  "end": 4.8
+ },
+ {
+  "word": "try",
+  "start": 4.68,
+  "end": 5.03
+ },
+ {
+  "word": "it,",
+  "start": 5.12,
+  "end": 5.36
+ },
+ {
+  "word": "and",
+  "start": 5.36,
+  "end": 5.56
+ },
+ {
+  "word": "you'll",
+  "start": 5.56,
+  "end": 5.88
+ },
+ {
+  "word": "probably",
+  "start": 5.88,
+  "end": 6.36
+ },
+ {
+  "word": "get",
+  "start": 6.36,
+  "end": 6.56
+ },
+ {
+  "word": "stuck",
+  "start": 6.56,
+  "end": 6.88
+ },
+ {
+  "word": "at",
+  "start": 6.88,
+  "end": 7.04
+ },
+ {
+  "word": "about",
+  "start": 7.04,
+  "end": 7.36
+ },
+ {
+  "word": "seven",
+  "start": 7.36,
+  "end": 7.8
+ },
+ {
+  "word": "folds.",
+  "start": 7.8,
+  "end": 8.26
+ },
+ {
+  "word": "So",
+  "start": 8.6,
+  "end": 8.62
+ },
+ {
+  "word": "why",
+  "start": 8.76,
+  "end": 9.08
+ },
+ {
+  "word": "does",
+  "start": 9.08,
+  "end": 9.4
+ },
+ {
+  "word": "something",
+  "start": 9.4,
+  "end": 9.8
+ },
+ {
+  "word": "so",
+  "start": 9.8,
+  "end": 10.06
+ },
+ {
+  "word": "thin",
+  "start": 10.12,
+  "end": 10.56
+ },
+ {
+  "word": "get",
+  "start": 10.6,
+  "end": 10.92
+ },
+ {
+  "word": "so",
+  "start": 10.92,
+  "end": 11.18
+ },
+ {
+  "word": "thick,",
+  "start": 11.24,
+  "end": 11.77
+ },
+ {
+  "word": "so",
+  "start": 11.84,
+  "end": 12.1
+ },
+ {
+  "word": "fast?",
+  "start": 12.2,
+  "end": 12.64
+ },
+ {
+  "word": "Every",
+  "start": 13.14,
+  "end": 13.4
+ },
+ {
+  "word": "fold",
+  "start": 13.4,
+  "end": 13.84
+ },
+ {
+  "word": "doubles",
+  "start": 13.96,
+  "end": 14.52
+ },
+ {
+  "word": "the",
+  "start": 14.52,
+  "end": 14.72
+ },
+ {
+  "word": "stack.",
+  "start": 14.72,
+  "end": 15.1
+ },
+ {
+  "word": "One",
+  "start": 15.42,
+  "end": 15.53
+ },
+ {
+  "word": "layer",
+  "start": 15.54,
+  "end": 15.98
+ },
+ {
+  "word": "becomes",
+  "start": 15.98,
+  "end": 16.54
+ },
+ {
+  "word": "two.",
+  "start": 16.54,
+  "end": 16.82
+ },
+ {
+  "word": "Two",
+  "start": 17.1,
+  "end": 17.41
+ },
+ {
+  "word": "become",
+  "start": 17.42,
+  "end": 17.98
+ },
+ {
+  "word": "four.",
+  "start": 17.98,
+  "end": 18.32
+ },
+ {
+  "word": "Then",
+  "start": 18.6,
+  "end": 18.94
+ },
+ {
+  "word": "eight.",
+  "start": 18.94,
+  "end": 19.42
+ },
+ {
+  "word": "After",
+  "start": 19.7,
+  "end": 19.94
+ },
+ {
+  "word": "seven",
+  "start": 19.94,
+  "end": 20.38
+ },
+ {
+  "word": "folds,",
+  "start": 20.38,
+  "end": 20.86
+ },
+ {
+  "word": "you're",
+  "start": 20.86,
+  "end": 21.18
+ },
+ {
+  "word": "holding",
+  "start": 21.18,
+  "end": 21.54
+ },
+ {
+  "word": "a",
+  "start": 21.54,
+  "end": 21.71
+ },
+ {
+  "word": "hundred",
+  "start": 21.74,
+  "end": 22.06
+ },
+ {
+  "word": "and",
+  "start": 22.06,
+  "end": 22.26
+ },
+ {
+  "word": "twenty-eight",
+  "start": 22.26,
+  "end": 22.94
+ },
+ {
+  "word": "layers.",
+  "start": 22.94,
+  "end": 23.48
+ },
+ {
+  "word": "That's",
+  "start": 23.72,
+  "end": 23.86
+ },
+ {
+  "word": "about",
+  "start": 23.86,
+  "end": 24.06
+ },
+ {
+  "word": "as",
+  "start": 24.06,
+  "end": 24.22
+ },
+ {
+  "word": "thick",
+  "start": 24.22,
+  "end": 24.5
+ },
+ {
+  "word": "as",
+  "start": 24.5,
+  "end": 24.66
+ },
+ {
+  "word": "a",
+  "start": 24.66,
+  "end": 24.78
+ },
+ {
+  "word": "notebook.",
+  "start": 24.78,
+  "end": 25.32
+ },
+ {
+  "word": "And",
+  "start": 25.66,
+  "end": 25.78
+ },
+ {
+  "word": "here's",
+  "start": 25.66,
+  "end": 26.02
+ },
+ {
+  "word": "the",
+  "start": 26.02,
+  "end": 26.18
+ },
+ {
+  "word": "catch.",
+  "start": 26.18,
+  "end": 26.6
+ },
+ {
+  "word": "Each",
+  "start": 26.82,
+  "end": 27.02
+ },
+ {
+  "word": "fold",
+  "start": 27.02,
+  "end": 27.46
+ },
+ {
+  "word": "also",
+  "start": 27.5,
+  "end": 27.86
+ },
+ {
+  "word": "makes",
+  "start": 27.86,
+  "end": 28.14
+ },
+ {
+  "word": "the",
+  "start": 28.14,
+  "end": 28.3
+ },
+ {
+  "word": "paper",
+  "start": 28.3,
+  "end": 28.74
+ },
+ {
+  "word": "half",
+  "start": 28.74,
+  "end": 29.02
+ },
+ {
+  "word": "as",
+  "start": 29.02,
+  "end": 29.26
+ },
+ {
+  "word": "long.",
+  "start": 29.26,
+  "end": 29.58
+ },
+ {
+  "word": "So",
+  "start": 29.86,
+  "end": 29.98
+ },
+ {
+  "word": "the",
+  "start": 29.86,
+  "end": 30.08
+ },
+ {
+  "word": "stack",
+  "start": 30.08,
+  "end": 30.44
+ },
+ {
+  "word": "gets",
+  "start": 30.44,
+  "end": 30.76
+ },
+ {
+  "word": "thicker",
+  "start": 30.76,
+  "end": 31.28
+ },
+ {
+  "word": "and",
+  "start": 31.28,
+  "end": 31.6
+ },
+ {
+  "word": "shorter",
+  "start": 31.6,
+  "end": 32.12
+ },
+ {
+  "word": "at",
+  "start": 32.12,
+  "end": 32.32
+ },
+ {
+  "word": "the",
+  "start": 32.32,
+  "end": 32.44
+ },
+ {
+  "word": "same",
+  "start": 32.44,
+  "end": 32.88
+ },
+ {
+  "word": "time.",
+  "start": 32.88,
+  "end": 33.18
+ },
+ {
+  "word": "The",
+  "start": 33.54,
+  "end": 33.6
+ },
+ {
+  "word": "bend",
+  "start": 33.6,
+  "end": 34.04
+ },
+ {
+  "word": "has",
+  "start": 34.04,
+  "end": 34.24
+ },
+ {
+  "word": "to",
+  "start": 34.24,
+  "end": 34.4
+ },
+ {
+  "word": "wrap",
+  "start": 34.4,
+  "end": 34.72
+ },
+ {
+  "word": "around",
+  "start": 34.72,
+  "end": 35.12
+ },
+ {
+  "word": "the",
+  "start": 35.12,
+  "end": 35.32
+ },
+ {
+  "word": "whole",
+  "start": 35.32,
+  "end": 35.64
+ },
+ {
+  "word": "stack,",
+  "start": 35.64,
+  "end": 36.08
+ },
+ {
+  "word": "and",
+  "start": 36.26,
+  "end": 36.32
+ },
+ {
+  "word": "that",
+  "start": 36.32,
+  "end": 36.56
+ },
+ {
+  "word": "curve",
+  "start": 36.56,
+  "end": 36.96
+ },
+ {
+  "word": "eats",
+  "start": 36.96,
+  "end": 37.4
+ },
+ {
+  "word": "up",
+  "start": 37.4,
+  "end": 37.66
+ },
+ {
+  "word": "paper.",
+  "start": 37.68,
+  "end": 38.04
+ },
+ {
+  "word": "Soon",
+  "start": 38.34,
+  "end": 38.56
+ },
+ {
+  "word": "the",
+  "start": 38.6,
+  "end": 38.88
+ },
+ {
+  "word": "paper",
+  "start": 38.88,
+  "end": 39.24
+ },
+ {
+  "word": "is",
+  "start": 39.24,
+  "end": 39.44
+ },
+ {
+  "word": "too",
+  "start": 39.44,
+  "end": 39.76
+ },
+ {
+  "word": "short",
+  "start": 39.76,
+  "end": 40.12
+ },
+ {
+  "word": "and",
+  "start": 40.12,
+  "end": 40.36
+ },
+ {
+  "word": "too",
+  "start": 40.36,
+  "end": 40.71
+ },
+ {
+  "word": "thick",
+  "start": 40.72,
+  "end": 41.12
+ },
+ {
+  "word": "to",
+  "start": 41.12,
+  "end": 41.32
+ },
+ {
+  "word": "bend.",
+  "start": 41.32,
+  "end": 41.64
+ },
+ {
+  "word": "A",
+  "start": 42.06,
+  "end": 42.18
+ },
+ {
+  "word": "high",
+  "start": 42.06,
+  "end": 42.28
+ },
+ {
+  "word": "school",
+  "start": 42.28,
+  "end": 42.56
+ },
+ {
+  "word": "student",
+  "start": 42.56,
+  "end": 43.04
+ },
+ {
+  "word": "named",
+  "start": 43.04,
+  "end": 43.32
+ },
+ {
+  "word": "Britney",
+  "start": 43.32,
+  "end": 43.76
+ },
+ {
+  "word": "Gallivan",
+  "start": 43.76,
+  "end": 44.32
+ },
+ {
+  "word": "worked",
+  "start": 44.32,
+  "end": 44.6
+ },
+ {
+  "word": "out",
+  "start": 44.6,
+  "end": 44.8
+ },
+ {
+  "word": "the",
+  "start": 44.8,
+  "end": 44.92
+ },
+ {
+  "word": "math.",
+  "start": 44.92,
+  "end": 45.26
+ },
+ {
+  "word": "To",
+  "start": 45.54,
+  "end": 45.66
+ },
+ {
+  "word": "fold",
+  "start": 45.54,
+  "end": 45.94
+ },
+ {
+  "word": "paper",
+  "start": 45.94,
+  "end": 46.34
+ },
+ {
+  "word": "twelve",
+  "start": 46.34,
+  "end": 46.82
+ },
+ {
+  "word": "times,",
+  "start": 46.82,
+  "end": 47.3
+ },
+ {
+  "word": "she",
+  "start": 47.3,
+  "end": 47.58
+ },
+ {
+  "word": "used",
+  "start": 47.58,
+  "end": 47.94
+ },
+ {
+  "word": "one",
+  "start": 47.94,
+  "end": 48.18
+ },
+ {
+  "word": "strip",
+  "start": 48.18,
+  "end": 48.5
+ },
+ {
+  "word": "of",
+  "start": 48.5,
+  "end": 48.66
+ },
+ {
+  "word": "tissue",
+  "start": 48.66,
+  "end": 49.06
+ },
+ {
+  "word": "paper",
+  "start": 49.06,
+  "end": 49.46
+ },
+ {
+  "word": "more",
+  "start": 49.46,
+  "end": 49.66
+ },
+ {
+  "word": "than",
+  "start": 49.66,
+  "end": 49.82
+ },
+ {
+  "word": "a",
+  "start": 49.82,
+  "end": 49.94
+ },
+ {
+  "word": "kilometer",
+  "start": 49.94,
+  "end": 50.74
+ },
+ {
+  "word": "long.",
+  "start": 50.74,
+  "end": 51.06
+ },
+ {
+  "word": "Now",
+  "start": 51.38,
+  "end": 51.57
+ },
+ {
+  "word": "imagine",
+  "start": 51.66,
+  "end": 52.3
+ },
+ {
+  "word": "the",
+  "start": 52.3,
+  "end": 52.46
+ },
+ {
+  "word": "doubling",
+  "start": 52.46,
+  "end": 52.98
+ },
+ {
+  "word": "could",
+  "start": 52.98,
+  "end": 53.18
+ },
+ {
+  "word": "keep",
+  "start": 53.18,
+  "end": 53.5
+ },
+ {
+  "word": "going.",
+  "start": 53.5,
+  "end": 53.9
+ },
+ {
+  "word": "Twenty-three",
+  "start": 54.26,
+  "end": 55.025
+ },
+ {
+  "word": "folds:",
+  "start": 55.025,
+  "end": 55.44
+ },
+ {
+  "word": "about",
+  "start": 55.64,
+  "end": 55.78
+ },
+ {
+  "word": "as",
+  "start": 55.78,
+  "end": 55.98
+ },
+ {
+  "word": "tall",
+  "start": 55.98,
+  "end": 56.34
+ },
+ {
+  "word": "as",
+  "start": 56.34,
+  "end": 56.5
+ },
+ {
+  "word": "the",
+  "start": 56.5,
+  "end": 56.7
+ },
+ {
+  "word": "tallest",
+  "start": 56.7,
+  "end": 57.22
+ },
+ {
+  "word": "building",
+  "start": 57.22,
+  "end": 57.66
+ },
+ {
+  "word": "on",
+  "start": 57.66,
+  "end": 57.92
+ },
+ {
+  "word": "Earth.",
+  "start": 57.98,
+  "end": 58.38
+ },
+ {
+  "word": "Forty-two",
+  "start": 58.66,
+  "end": 59.34
+ },
+ {
+  "word": "folds:",
+  "start": 59.34,
+  "end": 59.78
+ },
+ {
+  "word": "past",
+  "start": 60.0,
+  "end": 60.34
+ },
+ {
+  "word": "the",
+  "start": 60.38,
+  "end": 60.62
+ },
+ {
+  "word": "Moon.",
+  "start": 60.62,
+  "end": 61.04
+ },
+ {
+  "word": "That's",
+  "start": 61.42,
+  "end": 61.58
+ },
+ {
+  "word": "the",
+  "start": 61.58,
+  "end": 61.78
+ },
+ {
+  "word": "strange",
+  "start": 61.78,
+  "end": 62.3
+ },
+ {
+  "word": "thing",
+  "start": 62.3,
+  "end": 62.58
+ },
+ {
+  "word": "about",
+  "start": 62.58,
+  "end": 62.86
+ },
+ {
+  "word": "doubling.",
+  "start": 62.86,
+  "end": 63.34
+ },
+ {
+  "word": "It",
+  "start": 63.62,
+  "end": 63.7
+ },
+ {
+  "word": "looks",
+  "start": 63.7,
+  "end": 64.1
+ },
+ {
+  "word": "tiny",
+  "start": 64.1,
+  "end": 64.54
+ },
+ {
+  "word": "for",
+  "start": 64.62,
+  "end": 64.82
+ },
+ {
+  "word": "a",
+  "start": 64.82,
+  "end": 64.99
+ },
+ {
+  "word": "long",
+  "start": 65.02,
+  "end": 65.42
+ },
+ {
+  "word": "time.",
+  "start": 65.42,
+  "end": 65.74
+ },
+ {
+  "word": "Then,",
+  "start": 66.02,
+  "end": 66.38
+ },
+ {
+  "word": "suddenly,",
+  "start": 66.56,
+  "end": 67.22
+ },
+ {
+  "word": "it's",
+  "start": 67.42,
+  "end": 67.7
+ },
+ {
+  "word": "huge.",
+  "start": 67.74,
+  "end": 68.18
+ }
+]

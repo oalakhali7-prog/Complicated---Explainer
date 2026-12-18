@@ -1,15 +1,18 @@
-Most people think a microwave oven is tuned to the exact frequency of water. It isn't.
-
-Water does have a sweet spot, where it soaks up energy fastest. At room temperature, that's around twenty gigahertz. Your oven runs at two point four five.
-
-So what's actually heating your food?
-
-A water molecule is lopsided. One end is slightly negative, the other slightly positive. Put it in an electric field, and it turns to line up.
-
-Inside the oven, that field flips back and forth about two and a half billion times a second. The molecules keep twisting to follow it. But they're tangled up with their neighbours, so they lag and jostle. All that tugging and bumping is the heat.
-
-And missing the sweet spot helps. Near twenty gigahertz, the outer layer would soak up almost everything. At two point four five, the waves get a few centimetres in before they fade.
-
-One catch. The waves bounce around the metal box and pile up into hot and cold spots. That's why the plate turns.
-
-So your microwave isn't tuned to water. Lucky for you. If it were, dinner would scorch on the outside long before the middle got warm.
+Fold a sheet of paper in half forty-two times, and it would reach the Moon.
+But try it, and you'll probably get stuck at about seven folds.
+So why does something so thin get so thick, so fast?
+Every fold doubles the stack.
+One layer becomes two. Two become four. Then eight.
+After seven folds, you're holding a hundred and twenty-eight layers.
+That's about as thick as a notebook.
+And here's the catch. Each fold also makes the paper half as long.
+So the stack gets thicker and shorter at the same time.
+The bend has to wrap around the whole stack, and that curve eats up paper.
+Soon the paper is too short and too thick to bend.
+A high school student named Britney Gallivan worked out the math.
+To fold paper twelve times, she used one strip of tissue paper more than a kilometer long.
+Now imagine the doubling could keep going.
+Twenty-three folds: about as tall as the tallest building on Earth.
+Forty-two folds: past the Moon.
+That's the strange thing about doubling.
+It looks tiny for a long time. Then, suddenly, it's huge.
