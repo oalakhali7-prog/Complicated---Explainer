@@ -1,25 +1,28 @@
-# QA: microwave-not-tuned-to-water
+# QA: paper-folding-moon
 
-File: `output/microwave-not-tuned-to-water.mp4` (31.4 MB, not committed)
+**File:** `output/paper-folding-moon.mp4` (17 MB) · contact sheet `output/paper-folding-moon_contact-sheet.jpg`
 
-## Technical (ffprobe / ffmpeg)
-- H.264 High, yuv420p (TV range, BT.709), 1080×1920, 30 fps, 2080 frames, 69.33 s
-- AAC LC 48 kHz stereo, 69.33 s: audio and video lengths match
-- Decoded start to end with no errors
-- Loudness −15.0 LUFS integrated, true peak −1.5 dBTP; narration −22 LUFS vs bed −39 LUFS before normalisation (about 17 dB of separation)
+## Technical
+| Check | Result |
+|---|---|
+| Video | H.264, 1080×1920, 30 fps, 80.50 s (2415 frames) |
+| Audio | AAC 48 kHz stereo, 80.51 s |
+| Decode start to end | OK (ffmpeg null decode, no errors) |
+| Loudness | −15.0 LUFS integrated, −1.5 dBFS peak (two-pass loudnorm, linear) |
+| Duration | Within 45–90 s |
 
-## Visual (contact sheet: output/microwave-not-tuned-to-water_contact-sheet.jpg)
-- 22 frames covering every scene boundary and mid-scene point, inspected
-- Fixed in earlier rounds: oven door too opaque; molecule close-up cropped and overlapping the title; scene 4 molecule grid spilling into the captions; scene 5 waves overlapping labels; scene 6 ray invisible (1 px GL lines → tube mesh); δ+ halo shown too early; stray strike-through stub at frame 0; scene 5 nearly empty for ~2 s; scene 7 oven cut off at the right edge
-- 3D is real WebGL (Three.js via @remotion/three, ANGLE/SwiftShader in headless Chromium); no fallback needed
-- Determinism: the same frame rendered twice gave identical pixels (max diff 0)
-- Remaining minor issue: the "hot"/"cold" labels in scene 6 sit near the cavity edges rather than on a specific spot
+## Audio
+- Narration: ElevenLabs, Adam - Radio Announcer (`wBXNqKUATyqu0RtYt25i`), `eleven_v4`, fixed settings, 1,202 characters. No speed, pitch or pause changes.
+- First word not clipped (onset rises from −62 dB in the first 30 ms); last word decays naturally.
+- ASR check heard every script word; "Britney" transcribed as "Brittany" (same pronunciation).
+- Bed is ≈13 dB under the voice; effects are short and tied to visible events (fold swishes, Moon thumps, bar clicks, chime at 12).
 
-## Audio / captions
-- First word not clipped (150 ms lead-in); narration ends at 68.44 s, followed by the oven "ding" at 68.66 s
-- Word timings: sherpa-onnx ASR token timestamps, 191/199 exact word matches, the other 8 were spelling/split variants (micro wave, neighbors, giggerts…). ASR put sentence-initial words 0.2–0.5 s early, so starts were snapped out of measured pauses (40 words adjusted). Spot-checked 7 sentence starts in the final render: each caption appears with its sentence.
-- Pronunciation: Kokoro phonemises "gigahertz" as /ˈɡɪɡəˌhɜːts/ (final z close to s). The ASR heard it as "giggerts", which may be a model vocabulary limitation. It hasn't been checked by ear in this headless environment, so please listen to it.
-- No human listening pass was possible here. Checks were instrumental only (levels, silences, ASR transcript match).
+## Visual (contact sheet reviewed, 2 preview rounds + 1 polish round)
+Fixed during preview: fold-scene camera too close; 7-fold block cropped and labels overlapping; "×2" badge on top of the stack; 2002 strip markers too small from high up; faded labels behind the end card.
 
-## Accuracy
-- Every factual claim is mapped to a source in research.md; illustrative visuals carry "Simplified", "Schematic" or "simplified (Debye) model" tags
+Honest labels on screen: "Not to scale" (Earth–Moon), "Magnified · sizes approximate", "Thickness exaggerated", "Heights to scale · Earth & Moon enlarged", "Simplified cross-section", "Folding one way · Gallivan's formula".
+
+## Known limitations
+- The fold animation is a rigid hinge, not bending paper (labelled schematic in the storyboard).
+- In scene 8 the far distance markers bunch up near the horizon for about a second; the near markers stay readable.
+- Fold-7 block numbers are for A4 (19 × 26 × 13 mm); US Letter is very similar.

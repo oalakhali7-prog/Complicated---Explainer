@@ -12,3 +12,6 @@ tools/align/models/
 work/voice16k.wav
 work/render.log
 work/*.log
+work/preview*/
+__pycache__/
+work/*.mp3

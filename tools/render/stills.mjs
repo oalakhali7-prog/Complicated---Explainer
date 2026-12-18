@@ -1,5 +1,5 @@
 // Render selected frames as stills with one bundle. Usage:
-// node tools/render/stills.mjs <outDir> <scale> <frame> [frame...]
+// COMP=<id> node tools/render/stills.mjs <outDir> <scale> <frame> [frame...]  (COMP defaults to Microwave)
 import { bundle } from "@remotion/bundler";
 import { renderStill, selectComposition } from "@remotion/renderer";
 import path from "node:path";
@@ -10,7 +10,7 @@ fs.mkdirSync(outDir, { recursive: true });
 const serveUrl = await bundle({ entryPoint: path.resolve("src/index.ts") });
 const browserExecutable = "/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell";
 const chromiumOptions = { gl: "angle" };
-const composition = await selectComposition({ serveUrl, id: "Microwave", browserExecutable, chromiumOptions, inputProps: {} });
+const composition = await selectComposition({ serveUrl, id: process.env.COMP ?? "Microwave", browserExecutable, chromiumOptions, inputProps: {} });
 for (const fr of frames) {
   const t0 = Date.now();
   await renderStill({ serveUrl, composition, frame: Number(fr), output: path.join(outDir, `f${String(fr).padStart(4, "0")}.jpg`), imageFormat: "jpeg", jpegQuality: 85, scale: Number(scale), browserExecutable, chromiumOptions });

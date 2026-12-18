@@ -1,26 +1,18 @@
-# Storyboard: Your microwave isn't tuned to water
+# Storyboard: why you can't fold paper more than about 7 times
 
-Composition 1080×1920, 30 fps, 2080 frames (69.33 s; narration 68.84 s + short hold).
-Timings come from the measured narration (words.json).
+Slug: `paper-folding-moon` · Voice 79.04 s + 1.46 s hold → 80.5 s (2415 frames @ 30 fps). Timings come from `work/words.json`.
 
-## Palette
-- Background: near-black blue-grey `#0b0f14` → `#121a23`, soft vignette
-- Field / microwaves: cool cyan `#4cc9f0`
-- Heat: amber → orange-red `#ffb347` / `#ff6b35` / `#d62828`
-- Water molecule: oxygen coral `#e4572e`, hydrogen ivory `#f1efe7`
-- Text: off-white `#f4f1ea`; accent amber `#ffb347`
-- Emotional arc: cool and mysterious (myth) → clinical (chart) → warming (heat) → reassuring payoff
+**Palette:** night ink `#0b0f1f` → `#1b2342` (space, depth) · paper cream `#f3ead8` / shade `#d8ccb2` · gold accent `#ffc857` (doubling, key words) · coral `#ff6b5b` (limits, "stuck") · moon grey `#c9ccd6` · earth blue `#4a86e8`.
+**Visual grammar:** one cream paper object that keeps getting thicker; the screen always shows *how tall* (gold) against *how much is left* (coral).
 
-Fonts: Space Grotesk (display), Inter (captions/labels), both OFL via @fontsource.
-
-| # | Time | Narration | Viewer must understand | Visual | Camera | Sound | Accuracy note |
+| # | Time (s) | Narration | Viewer must get | Visual | Camera | Sound | Accuracy note |
 |---|---|---|---|---|---|---|---|
-| 1 | 0.00–5.75 | "Most people think … It isn't." | The common story is wrong | 3D procedural microwave oven in a dark space, glowing interior. Title "Tuned to water?" Red strike at "It isn't" (4.8 s). | Slow push-in, slight orbit | Low hum, soft click at 4.8 s | none |
-| 2 | 5.75–15.55 | "Water does have a sweet spot … two point four five." | Water absorbs best near 20 GHz; ovens run at 2.45 GHz, well below | Debye-model loss curve for room-temp water on a log frequency axis (1–100 GHz). Curve draws on; peak marker "≈20 GHz" at 11.2 s; oven marker "2.45 GHz" at 13.1 s on the low flank | Gentle drift/zoom on the chart | Whoosh in | Broad loss peak (not a resonance). Curve labelled "simplified Debye model". |
-| 3 | 15.55–27.35 | "So what's actually heating … line up." | A water molecule is polar and turns in a field | 3D water molecule (104.5° bond angle), δ− at O, δ+ at H. At 24.0 s two field plates (+/−) and field lines; molecule rotates so its H side faces the − plate | Macro orbit, pull back when plates appear | Soft swell | Partial charges shown as δ−/δ+ |
-| 4 | 27.35–41.70 | "Inside the oven … is the heat." | Field flips billions of times/s; molecules lag, jostle → heat | Many molecules in a box; field arrow flips; molecules wobble after it with lag and jitter, colour warming blue→amber; label "2.45 billion cycles / s" and "shown ~10⁹× slower"; tag "simplified" | Medium shot, slow push-in | Rhythmic soft pulse following field flips, slowed | Real molecules don't rotate in sync; hydrogen-bonded. Tag on screen. |
-| 5 | 41.70–53.15 | "And missing the sweet spot … before they fade." | Off-peak frequency reaches deeper into food | Cross-section of a food block with cm ruler. 20 GHz: heat confined to a thin rim. 2.45 GHz: heat reaches a few cm | Static, framed diagram with slow zoom | Whoosh at swap | Schematic depths: ~mm vs a few cm (USDA 2.5–3.8 cm) |
-| 6 | 53.15–60.35 | "One catch … plate turns." | Standing waves make hot/cold spots; the turntable moves food through them | 3D cutaway oven floor with schematic hot/cold heat map; turntable with food rotates through it | Crane down to top view | Turntable hum | Pattern is schematic; turntable averages, doesn't remove pattern |
-| 7 | 60.35–69.33 | "So your microwave … middle got warm." | Takeaway: not tuned to water, and that's useful | Back to 3D oven from scene 1, warm glow. Line "Not tuned to water." then mini 20 GHz cross-section "scorched outside / cold middle". End card "A lucky mismatch." | Pull back | Soft bell at end | Consistent with claim 6 |
-
-Captions: phrase captions, lower-middle (centre ~y 1420), max 2 lines, accent colour on key terms (20 GHz, 2.45, heat, hot and cold).
+| 1 | 0.00–7.70 | "Fold a sheet… stuck at about seven?" | The Moon claim, and the puzzle | 3D Earth (bottom) and Moon (top). Fold counter ticks 0→42; a cream paper column stays invisible for ages, then shoots up to the Moon at 42. At "So why…" (4.76) the column drops away; a big coral "7" with "where most people get stuck". | Slow crane up from Earth to Moon, then settle | Soft rising pad, thump when the column hits the Moon | "Earth and Moon not to scale" tag |
+| 2 | 7.70–11.30 | "Start with one sheet… human hair." | How thin one sheet is | Magnified side view: paper edge slab next to a hair cross-section of similar size; "≈ 0.1 mm" bracket | Slow push-in | Paper swish | "Magnified", "about" |
+| 3 | 11.30–20.80 | "Fold it once… doubles the stack." | Each fold doubles the layers | 3D sheet folds in half 5 times, synced to "two/four/eight/sixteen/thirty-two". Big layer count; "×2" badge at "doubles". | Slow orbit, framing refits as the stack shrinks and thickens | Paper fold swish per fold | Rigid hinge fold is schematic |
+| 4 | 20.80–32.85 | "That's the strange thing… pass the Moon." | Doubling explodes | To-scale stack tower vs a person, Mount Everest (fold 27), then Earth and Moon (fold 42). View zooms out so the stack always fills the frame; height readout in friendly units. | Continuous log zoom-out | Rising pad, soft tick per fold, thump at Moon | Heights to scale; Earth/Moon enlarged (tagged) |
+| 5 | 32.85–40.50 | "But here's the catch… same time." | Thicker AND smaller | Split: top view of the sheet halving (alternate directions), side view of thickness doubling. Labels "Thickness ×2" (gold) / "Size ÷2" (coral). | Locked | Fold swishes | — |
+| 6 | 40.50–48.10 | "By fold seven… nothing left to bend." | After 7 folds it's a near-cube | 3D 128-layer block ≈ 19 × 26 × 13 mm with dimension callouts; a bend attempt fails (block wobbles, "too stiff"). | Slow orbit | Low knock on failed bend | Numbers for A4 (research #7) |
+| 7 | 48.10–60.45 | "There's a second problem… last one." | The curve eats paper; ×4 per fold | Cross-section of a folded stack: nested U-curves, the outer layer highlighted gold with its extra length. Then bars for folds 9–12, each about ×4. | Locked, slight push | Click per bar | Gallivan's formula, one-direction folding |
+| 8 | 60.45–72.25 | "In 2002… over a kilometer long." | Someone actually did 12 | 3D: a long paper strip running to the horizon with distance markers; name card "Britney Gallivan · 2002"; fold counter up to 12 at "twelve"; "≈ 1.2 km" at "kilometer". | Fly along the strip, then rise | Swish, gentle chime at 12 | Don't call it a current unchallenged record |
+| 9 | 72.25–80.50 | "So the Moon was never the problem…" | Paper runs out first | Back to Earth–Moon. The column stops as a tiny nub at fold 7 ("1.3 cm"); the long empty gap glows. End card: "Doubling: tiny → huge". | Pull back to wide | Pad resolves, soft end tone | — |

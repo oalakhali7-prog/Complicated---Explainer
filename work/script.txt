@@ -1,15 +1,17 @@
-Most people think a microwave oven is tuned to the exact frequency of water. It isn't.
+Fold a sheet of paper in half forty-two times, and it would reach the Moon. So why do most people get stuck at about seven?
 
-Water does have a sweet spot, where it soaks up energy fastest. At room temperature, that's around twenty gigahertz. Your oven runs at two point four five.
+Start with one sheet. It's about as thin as a human hair.
 
-So what's actually heating your food?
+Fold it once. Now it's two layers. Fold again, four. Then eight, sixteen, thirty-two. Every fold doubles the stack.
 
-A water molecule is lopsided. One end is slightly negative, the other slightly positive. Put it in an electric field, and it turns to line up.
+That's the strange thing about doubling. It starts slow, then it explodes. After twenty-seven folds, the stack would be taller than Mount Everest. After forty-two, it would pass the Moon.
 
-Inside the oven, that field flips back and forth about two and a half billion times a second. The molecules keep twisting to follow it. But they're tangled up with their neighbours, so they lag and jostle. All that tugging and bumping is the heat.
+But here's the catch. Each fold also cuts the sheet in half. So the paper gets thicker and smaller at the same time.
 
-And missing the sweet spot helps. Near twenty gigahertz, the outer layer would soak up almost everything. At two point four five, the waves get a few centimetres in before they fade.
+By fold seven, a normal sheet is a tiny, stiff block, almost as thick as it is wide. There's nothing left to bend.
 
-One catch. The waves bounce around the metal box and pile up into hot and cold spots. That's why the plate turns.
+There's a second problem too. When a thick stack bends, the outside has to wrap around the inside. That curve eats up paper. Every extra fold needs about four times as much paper as the last one.
 
-So your microwave isn't tuned to water. Lucky for you. If it were, dinner would scorch on the outside long before the middle got warm.
+In 2002, a high school student named Britney Gallivan worked out the math, and then proved it. She folded one roll of thin paper in half twelve times. It was over a kilometer long.
+
+So the Moon was never the problem. The paper was. Doubling uses it up faster than you'd ever guess.
